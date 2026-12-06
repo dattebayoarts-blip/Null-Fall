@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://b3qxo1mqdl37b"]
+
+[ext_resource type="Script" uid="uid://dkcsp4sqathu3" path="res://Scenes/UI/start_screen.gd" id="1_3ckcp"]
+
+[node name="Start screen" type="Node2D" unique_id=1829163039]
+script = ExtResource("1_3ckcp")
+
+[node name="START GAME" type="Button" parent="." unique_id=1837034404]
+texture_filter = 1
+offset_left = 587.0
+offset_top = 318.0
+offset_right = 693.0
+offset_bottom = 349.0
+text = "START GAME"
+flat = true
+
+[node name="CONTINUE GAME" type="Button" parent="." unique_id=1231560213]
+texture_filter = 1
+offset_left = 575.0
+offset_top = 356.0
+offset_right = 711.0
+offset_bottom = 387.0
+text = "CONTNUE GAME"
+flat = true
+
+[node name="OPTIONS" type="Button" parent="." unique_id=54588403]
+texture_filter = 1
+offset_left = 602.0
+offset_top = 405.0
+offset_right = 681.0
+offset_bottom = 436.0
+text = "OPTIONS"
+flat = true
+
+[node name="QUIT" type="Button" parent="." unique_id=1197412024]
+texture_filter = 1
+offset_left = 617.0
+offset_top = 453.0
+offset_right = 670.0
+offset_bottom = 484.0
+text = "QUIT"
+flat = true
+
+[connection signal="pressed" from="START GAME" to="." method="_on_start_game_pressed"]

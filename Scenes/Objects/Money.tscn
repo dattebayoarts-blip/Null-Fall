@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://c66ho0ydat2s8"]
+
+[ext_resource type="Texture2D" uid="uid://b5f1elys7siiu" path="res://Assets/Enviorment/4 Animated objects/Money.png" id="1_eg5pb"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_l5sgv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eg5pb"]
+atlas = ExtResource("1_eg5pb")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5n2jp"]
+atlas = ExtResource("1_eg5pb")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hydds"]
+atlas = ExtResource("1_eg5pb")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_si4v7"]
+atlas = ExtResource("1_eg5pb")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfbcd"]
+atlas = ExtResource("1_eg5pb")
+region = Rect2(96, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rs44t"]
+atlas = ExtResource("1_eg5pb")
+region = Rect2(120, 0, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dlkee"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eg5pb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5n2jp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hydds")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_si4v7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kfbcd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rs44t")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8es5i"]
+radius = 6.0827627
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1071345961]
+physics_material_override = SubResource("PhysicsMaterial_l5sgv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1270928631]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_dlkee")
+frame_progress = 0.380085
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D" unique_id=1030775825]
+texture_filter = 1
+shape = SubResource("CircleShape2D_8es5i")

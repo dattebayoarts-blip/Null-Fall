@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dm4qa1ocs8y56"]
+
+[ext_resource type="Texture2D" uid="uid://cljqunk7n5jg2" path="res://Assets/Enviorment/4 Animated objects/Transporter2.png" id="1_6musa"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3yipq"]
+atlas = ExtResource("1_6musa")
+region = Rect2(0, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_34ryb"]
+atlas = ExtResource("1_6musa")
+region = Rect2(32, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x1nsk"]
+atlas = ExtResource("1_6musa")
+region = Rect2(64, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7rtxu"]
+atlas = ExtResource("1_6musa")
+region = Rect2(96, 0, 32, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dlkee"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3yipq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_34ryb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x1nsk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7rtxu")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8es5i"]
+size = Vector2(32, 16)
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1227674939]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1710872539]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_dlkee")
+frame_progress = 0.9729483
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D" unique_id=1372710169]
+shape = SubResource("RectangleShape2D_8es5i")

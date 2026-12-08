@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bnknk4kbauxpc"]
+
+[ext_resource type="Shader" uid="uid://dxfgwgeaqmogt" path="res://new_shader.gdshader" id="1_ykpi7"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l5sgv"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dlkee"]
+shader = ExtResource("1_ykpi7")
+shader_parameter/lod = 0.0
+
+[sub_resource type="Animation" id="Animation_wc6xi"]
+resource_name = "blur"
+length = 0.3
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_31q4h"]
+_data = {
+&"blur": SubResource("Animation_wc6xi")
+}
+
+[node name="Pause menu" type="Node2D" unique_id=815042871]
+process_mode = 3
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1633406563]
+material = SubResource("ShaderMaterial_l5sgv")
+offset_right = 370.0
+offset_bottom = 191.0
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=913095337]
+material = SubResource("ShaderMaterial_dlkee")
+offset_left = 119.0
+offset_top = 50.0
+offset_right = 253.0
+offset_bottom = 157.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=504592355]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer" unique_id=167460592]
+layout_mode = 2
+text = "Resume"
+
+[node name="Button2" type="Button" parent="PanelContainer/VBoxContainer" unique_id=1507167178]
+layout_mode = 2
+text = "Restart"
+
+[node name="Button3" type="Button" parent="PanelContainer/VBoxContainer" unique_id=1250814292]
+layout_mode = 2
+text = "Quit"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=610254756]
+libraries/ = SubResource("AnimationLibrary_31q4h")

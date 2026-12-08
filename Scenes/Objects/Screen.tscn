@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://ddv85wpeovjdl"]
+
+[ext_resource type="Texture2D" uid="uid://d3no38kgijxww" path="res://Assets/Enviorment/4 Animated objects/Screen1.png" id="1_o5bqf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_63eu8"]
+atlas = ExtResource("1_o5bqf")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jmira"]
+atlas = ExtResource("1_o5bqf")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hixtf"]
+atlas = ExtResource("1_o5bqf")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hifsh"]
+atlas = ExtResource("1_o5bqf")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dlkee"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_63eu8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jmira")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hixtf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hifsh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1138030074]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=408793943]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_dlkee")

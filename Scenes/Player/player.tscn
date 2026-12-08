@@ -467,10 +467,10 @@ animations = [{
 "speed": 4.0
 }, {
 "frames": [{
-"duration": 1.0,
+"duration": 1.3,
 "texture": SubResource("AtlasTexture_0a2xn")
 }, {
-"duration": 1.0,
+"duration": 1.3,
 "texture": SubResource("AtlasTexture_grehw")
 }, {
 "duration": 1.0,
@@ -561,16 +561,17 @@ script = ExtResource("1_06tpx")
 acceleration = 0.25
 deceleration = 0.5
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1216883626]
+[node name="Player animation" type="AnimatedSprite2D" parent="." unique_id=1216883626]
 texture_filter = 1
 position = Vector2(1.3750033, 22.124998)
 scale = Vector2(2.3593752, 2.203125)
 sprite_frames = SubResource("SpriteFrames_dlkee")
-animation = &"Walljump"
-frame = 5
+animation = &"jump"
+frame = 3
 frame_progress = 1.0
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1918411569]
+texture_filter = 1
 process_callback = 0
 position_smoothing_enabled = true
 drag_horizontal_enabled = true
@@ -579,5 +580,6 @@ drag_left_margin = 0.1
 drag_top_margin = 0.1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1637568005]
+texture_filter = 1
 position = Vector2(-1, 34.5)
 shape = SubResource("RectangleShape2D_dlkee")

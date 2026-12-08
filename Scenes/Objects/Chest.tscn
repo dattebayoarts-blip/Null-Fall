@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://d3iul8fkh0jba"]
+
+[ext_resource type="Texture2D" uid="uid://dyqh4equl4uc4" path="res://Assets/Enviorment/4 Animated objects/Chest.png" id="1_wug8n"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3qlbx"]
+atlas = ExtResource("1_wug8n")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v1m43"]
+atlas = ExtResource("1_wug8n")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jqbhe"]
+atlas = ExtResource("1_wug8n")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7uk5o"]
+atlas = ExtResource("1_wug8n")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mpsc5"]
+atlas = ExtResource("1_wug8n")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jh6lr"]
+atlas = ExtResource("1_wug8n")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iqi6j"]
+atlas = ExtResource("1_wug8n")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5bh85"]
+atlas = ExtResource("1_wug8n")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dlkee"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3qlbx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v1m43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jqbhe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7uk5o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mpsc5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jh6lr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iqi6j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5bh85")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dlkee"]
+size = Vector2(26.695652, 22.153847)
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=818299070]
+texture_filter = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=411196078]
+position = Vector2(3.8146973e-06, 23)
+scale = Vector2(2.15625, 2.4375)
+sprite_frames = SubResource("SpriteFrames_dlkee")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D" unique_id=2027045230]
+position = Vector2(-0.36232048, 4.102561)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_dlkee")
+
+[node name="Label" type="Label" parent="." unique_id=1521517068]
+offset_left = -61.0
+offset_top = -42.0
+offset_right = 78.0
+offset_bottom = -19.0
+text = "Press \"W\" to open"
+horizontal_alignment = 1

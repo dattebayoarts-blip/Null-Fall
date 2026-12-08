@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://ci5oxxvqjlyaq"]
+
+[ext_resource type="Script" uid="uid://bkofol2d8423x" path="res://Scenes/Objects/platform.gd" id="1_3nl8n"]
+[ext_resource type="Texture2D" uid="uid://db0l1sgwwejts" path="res://Assets/Enviorment/4 Animated objects/Platform.png" id="1_iowda"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_6c5xn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3nl8n"]
+atlas = ExtResource("1_iowda")
+region = Rect2(0, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x8n5u"]
+atlas = ExtResource("1_iowda")
+region = Rect2(32, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbv6q"]
+atlas = ExtResource("1_iowda")
+region = Rect2(64, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b6yqw"]
+atlas = ExtResource("1_iowda")
+region = Rect2(96, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sqnm0"]
+atlas = ExtResource("1_iowda")
+region = Rect2(128, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7va2j"]
+atlas = ExtResource("1_iowda")
+region = Rect2(160, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dsrbr"]
+atlas = ExtResource("1_iowda")
+region = Rect2(192, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ekalm"]
+atlas = ExtResource("1_iowda")
+region = Rect2(224, 0, 32, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dlkee"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3nl8n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x8n5u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wbv6q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b6yqw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sqnm0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7va2j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dsrbr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ekalm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dlkee"]
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1793140076]
+physics_material_override = SubResource("PhysicsMaterial_6c5xn")
+script = ExtResource("1_3nl8n")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1986652746]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_dlkee")
+frame = 7
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D" unique_id=1173089137]
+position = Vector2(0, -14)
+shape = SubResource("WorldBoundaryShape2D_dlkee")

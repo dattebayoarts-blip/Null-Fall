@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://bqei3mgr2uu8l"]
+
+[ext_resource type="Texture2D" uid="uid://h7umkd36i427" path="res://Assets/Enviorment/4 Animated objects/Screen2.png" id="1_dvlog"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_dlkee"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pcdhr"]
+atlas = ExtResource("1_dvlog")
+region = Rect2(0, 0, 32, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rhmma"]
+atlas = ExtResource("1_dvlog")
+region = Rect2(32, 0, 32, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmjpg"]
+atlas = ExtResource("1_dvlog")
+region = Rect2(64, 0, 32, 42)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8q8b"]
+atlas = ExtResource("1_dvlog")
+region = Rect2(96, 0, 32, 42)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dlkee"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pcdhr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rhmma")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lmjpg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8q8b")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=958614132]
+physics_material_override = SubResource("PhysicsMaterial_dlkee")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=305963385]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_dlkee")
+frame_progress = 0.12703726
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="AnimatedSprite2D" unique_id=4192777]
+polygon = PackedVector2Array(-7, -13, -7, -12, -8, -12, -8, -11, -9, -11, -9, -5, -10, -5, -10, 1, -9, 1, -9, 2, -8, 2, -8, 3, -7, 3, -7, 9, -3, 9, -3, 16, -7, 16, -7, 17, -8, 17, -8, 21, 8, 21, 8, 17, 7, 17, 7, 16, 3, 16, 3, 9, 4, 9, 4, 3, 5, 3, 5, 2, 6, 2, 6, 1, 7, 1, 7, -5, 8, -5, 8, -11, 7, -11, 7, -12, 6, -12, 6, -13)

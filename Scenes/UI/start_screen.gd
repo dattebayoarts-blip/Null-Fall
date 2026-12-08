@@ -10,7 +10,6 @@ func _ready() -> void:
 
 func _on_start_game_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/Levels/Level00.tscn")
-	get_tree
 
 func _on_continue_game_pressed() -> void:
 	pass

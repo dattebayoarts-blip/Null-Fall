@@ -24,7 +24,7 @@ var Lifes = 5
 var is_wall_jumping := false  
 
 # Attaching AnimationSprite2d to the Script
-@onready var animation: AnimatedSprite2D = $AnimatedSprite2D
+@onready var animation: AnimatedSprite2D = $"Player animation"
 
 
 func _ready() -> void:

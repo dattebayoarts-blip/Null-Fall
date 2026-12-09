@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://b0kqplw5m6a1m" path="res://Assets/Charecters/protagonist/2 Punk/Punk_death.png" id="4_dey5f"]
 [ext_resource type="Texture2D" uid="uid://coknqvf306fa6" path="res://Assets/Charecters/protagonist/2 Punk/Punk_doublejump.png" id="5_r5xpd"]
 [ext_resource type="Texture2D" uid="uid://1sw5f4g22cm3" path="res://Assets/Charecters/protagonist/2 Punk/Punk_attack2.png" id="6_ks1b7"]
+[ext_resource type="Texture2D" uid="uid://dxv31vbj28n7m" path="res://Assets/Charecters/protagonist/2 Punk/Punk_dash.png" id="7_7g0yx"]
 [ext_resource type="Texture2D" uid="uid://bhwtvwrtqd1r4" path="res://Assets/Charecters/protagonist/2 Punk/Punk_attack3.png" id="7_hnuln"]
 [ext_resource type="Texture2D" uid="uid://cnoslc47wv2wg" path="res://Assets/Charecters/protagonist/2 Punk/Punk_hurt.png" id="8_aqm4k"]
 [ext_resource type="Texture2D" uid="uid://cq8qd2lreuvy8" path="res://Assets/Charecters/protagonist/2 Punk/Punk_jump.png" id="9_rcvs5"]
@@ -132,6 +133,30 @@ region = Rect2(192, 0, 24, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mwii3"]
 atlas = ExtResource("3_7g0yx")
+region = Rect2(240, 0, 24, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0h8a"]
+atlas = ExtResource("7_7g0yx")
+region = Rect2(0, 0, 24, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mvmwy"]
+atlas = ExtResource("7_7g0yx")
+region = Rect2(48, 0, 24, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wb8kq"]
+atlas = ExtResource("7_7g0yx")
+region = Rect2(96, 0, 24, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oh6x4"]
+atlas = ExtResource("7_7g0yx")
+region = Rect2(144, 0, 24, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qc6x1"]
+atlas = ExtResource("7_7g0yx")
+region = Rect2(192, 0, 24, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bfk3i"]
+atlas = ExtResource("7_7g0yx")
 region = Rect2(240, 0, 24, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2aanf"]
@@ -405,6 +430,29 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_q0h8a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mvmwy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wb8kq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oh6x4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qc6x1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bfk3i")
+}],
+"loop": 0,
+"name": &"dash",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_2aanf")
 }, {
 "duration": 1.0,
@@ -553,8 +601,9 @@ animations = [{
 "speed": 9.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_dlkee"]
-size = Vector2(46, 79)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hdl7r"]
+radius = 17.0
+height = 72.0
 
 [node name="player" type="CharacterBody2D" unique_id=407256970]
 script = ExtResource("1_06tpx")
@@ -566,9 +615,7 @@ texture_filter = 1
 position = Vector2(1.3750033, 22.124998)
 scale = Vector2(2.3593752, 2.203125)
 sprite_frames = SubResource("SpriteFrames_dlkee")
-animation = &"jump"
-frame = 3
-frame_progress = 1.0
+animation = &"Idle"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1918411569]
 texture_filter = 1
@@ -581,5 +628,5 @@ drag_top_margin = 0.1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1637568005]
 texture_filter = 1
-position = Vector2(-1, 34.5)
-shape = SubResource("RectangleShape2D_dlkee")
+position = Vector2(4, 39)
+shape = SubResource("CapsuleShape2D_hdl7r")

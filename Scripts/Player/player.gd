@@ -167,8 +167,8 @@ func _play(anim_name: String) -> void:
 
 
 # Death 
-
 func _player_died():
 	Lifes -= 1
 	if Lifes <= 0:
 		get_tree().reload_current_scene()
+		

@@ -1,6 +1,6 @@
 Fall of the Null or Null//fall
 
-This is a game set in a retro-sci-fi industrial area where you try to excape the area and find out how you got here while fighting machines preventing you from excaping.
+This is a game set in a retro-sci-fi industrial area where you try to escape and find out how you got here, while fighting machines that keep you from escaping.
 The game is still in development
 
 You can build it by following the steps given below
@@ -13,3 +13,5 @@ Pull requests are open; if you want to change something, discuss it first.
 
 License:
 https://choosealicense.com/licenses/mit/
+
+I used AI earlier in this project because I didn't know about the rule against AI art, but I removed it later, and there is no AI-generated content in this project as of now.

@@ -66,6 +66,7 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	_update_animation(direction)
+	_fall_damage()
 
 
 # Dash 
@@ -165,10 +166,10 @@ func _play(anim_name: String) -> void:
 	elif animation.sprite_frames.has_animation(anim_idle):
 		animation.play(anim_idle)
 
-
-# Death 
-func _player_died():
-	Lifes -= 1
-	if Lifes <= 0:
+			
+#Fall Guys
+func _fall_damage():
+	if global_position.y >= 450: 
+		_play("death")
 		get_tree().reload_current_scene()
 		

@@ -4,6 +4,9 @@ signal died
 # Health/Lifes
 var Lifes = 5
 
+#Collectables
+var Money = 0
+
 # Movement
 @export var SPEED := 300.0
 @export_range(0, 1) var acceleration := 0.1
@@ -22,6 +25,7 @@ var Lifes = 5
 @export var anim_wall_jump := "Walljump"
 @export var anim_dash := "dash"          # falls back to Idle if it doesn't exist
 @export var anim_death := "death"
+@export var anim_money := "default"
 
 # WallJump
 var is_wall_jumping := false
@@ -41,10 +45,13 @@ var dash_elapsed := 0.0
 var air_dash_used := false
 
 @onready var animation: AnimatedSprite2D = $"Player animation"
-
+@onready var Money_Lable: Label = $CanvasLayer/Label
 
 func _ready() -> void:
-	animation.play("Idle")
+	add_to_group("player")
+	_play(anim_idle)
+	_play(anim_money)
+	_update_money_label()
 	
 	
 func _physics_process(delta: float) -> void:
@@ -69,6 +76,7 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	_update_animation(direction)
 	die()
+	
 
 
 # Dash 
@@ -174,5 +182,10 @@ func die():
 	if global_position.y <= -450: 
 		_play(anim_death)
 	
+func add_point(amount: int = 3) -> void:
+	Money += amount
+	_update_money_label()
 
+func _update_money_label() -> void:
+	Money_Lable.text = ": %d" % Money
 		

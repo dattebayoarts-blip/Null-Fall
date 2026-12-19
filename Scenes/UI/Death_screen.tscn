@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bwdurf5wp01v3"]
 
-[ext_resource type="Script" uid="uid://bygwkgwjctsfs" path="res://death_screen.gd" id="1_d3y8h"]
+[ext_resource type="Script" uid="uid://bygwkgwjctsfs" path="res://Scripts/System/death_screen.gd" id="1_d3y8h"]
 [ext_resource type="Texture2D" uid="uid://86hfkgektwoc" path="res://Assets/violance-thriller.regular.webp" id="2_mypln"]
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_5fcy7"]

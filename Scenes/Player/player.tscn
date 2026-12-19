@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://briwggj4by6tn" path="res://Assets/Charecters/protagonist/2 Punk/Punk_punch.png" id="10_h8ma5"]
 [ext_resource type="Texture2D" uid="uid://c3brji4f6ti4a" path="res://Assets/Charecters/protagonist/2 Punk/Punk_attack1.png" id="11_eksi1"]
 [ext_resource type="Texture2D" uid="uid://c7rjq1756oksy" path="res://Assets/Charecters/protagonist/2 Punk/Punk_run_attack.png" id="12_jincj"]
+[ext_resource type="Texture2D" uid="uid://b5f1elys7siiu" path="res://Assets/Enviorment/4 Animated objects/Money.png" id="15_dey5f"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_06tpx"]
 atlas = ExtResource("1_oikmp")
@@ -605,7 +606,59 @@ animations = [{
 radius = 17.0
 height = 72.0
 
-[node name="player" type="CharacterBody2D" unique_id=407256970]
+[sub_resource type="AtlasTexture" id="AtlasTexture_eg5pb"]
+atlas = ExtResource("15_dey5f")
+region = Rect2(0, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5n2jp"]
+atlas = ExtResource("15_dey5f")
+region = Rect2(24, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hydds"]
+atlas = ExtResource("15_dey5f")
+region = Rect2(48, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_si4v7"]
+atlas = ExtResource("15_dey5f")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfbcd"]
+atlas = ExtResource("15_dey5f")
+region = Rect2(96, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rs44t"]
+atlas = ExtResource("15_dey5f")
+region = Rect2(120, 0, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r5xpd"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eg5pb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5n2jp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hydds")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_si4v7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kfbcd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rs44t")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="player" type="CharacterBody2D" unique_id=407256970 groups=["player"]]
+collision_layer = 5
+collision_mask = 5
 script = ExtResource("1_06tpx")
 acceleration = 0.25
 deceleration = 0.5
@@ -636,3 +689,22 @@ drag_top_margin = 0.1
 texture_filter = 1
 position = Vector2(4, 39)
 shape = SubResource("CapsuleShape2D_hdl7r")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1721008179]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1368665581]
+offset_left = 42.0
+offset_top = -16.0
+offset_right = 116.0
+offset_bottom = 53.0
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_font_sizes/font_size = 30
+vertical_alignment = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CanvasLayer/Label" unique_id=303453324]
+texture_filter = 1
+position = Vector2(-13, 54.000004)
+scale = Vector2(1.4166666, 1.5416666)
+sprite_frames = SubResource("SpriteFrames_r5xpd")
+frame_progress = 0.77289474

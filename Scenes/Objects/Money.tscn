@@ -1,53 +1,52 @@
-[gd_scene format=3 uid="uid://c66ho0ydat2s8"]
+[gd_scene format=3 uid="uid://o6i6gw1craju"]
 
-[ext_resource type="Texture2D" uid="uid://b5f1elys7siiu" path="res://Assets/Enviorment/4 Animated objects/Money.png" id="1_eg5pb"]
+[ext_resource type="Script" uid="uid://cxx6kqif3e80d" path="res://Scripts/Objects/money.gd" id="1_ximo3"]
+[ext_resource type="Texture2D" uid="uid://b5f1elys7siiu" path="res://Assets/Enviorment/4 Animated objects/Money.png" id="2_0smj4"]
 
-[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_l5sgv"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_eg5pb"]
-atlas = ExtResource("1_eg5pb")
+[sub_resource type="AtlasTexture" id="AtlasTexture_fnex0"]
+atlas = ExtResource("2_0smj4")
 region = Rect2(0, 0, 24, 24)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_5n2jp"]
-atlas = ExtResource("1_eg5pb")
+[sub_resource type="AtlasTexture" id="AtlasTexture_8oo3n"]
+atlas = ExtResource("2_0smj4")
 region = Rect2(24, 0, 24, 24)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_hydds"]
-atlas = ExtResource("1_eg5pb")
+[sub_resource type="AtlasTexture" id="AtlasTexture_t8xyk"]
+atlas = ExtResource("2_0smj4")
 region = Rect2(48, 0, 24, 24)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_si4v7"]
-atlas = ExtResource("1_eg5pb")
+[sub_resource type="AtlasTexture" id="AtlasTexture_jobee"]
+atlas = ExtResource("2_0smj4")
 region = Rect2(72, 0, 24, 24)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_kfbcd"]
-atlas = ExtResource("1_eg5pb")
+[sub_resource type="AtlasTexture" id="AtlasTexture_ht6pc"]
+atlas = ExtResource("2_0smj4")
 region = Rect2(96, 0, 24, 24)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_rs44t"]
-atlas = ExtResource("1_eg5pb")
+[sub_resource type="AtlasTexture" id="AtlasTexture_sfec6"]
+atlas = ExtResource("2_0smj4")
 region = Rect2(120, 0, 24, 24)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dlkee"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_eg5pb")
+"texture": SubResource("AtlasTexture_fnex0")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_5n2jp")
+"texture": SubResource("AtlasTexture_8oo3n")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_hydds")
+"texture": SubResource("AtlasTexture_t8xyk")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_si4v7")
+"texture": SubResource("AtlasTexture_jobee")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_kfbcd")
+"texture": SubResource("AtlasTexture_ht6pc")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_rs44t")
+"texture": SubResource("AtlasTexture_sfec6")
 }],
 "loop": 1,
 "name": &"default",
@@ -57,14 +56,14 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_8es5i"]
 radius = 6.0827627
 
-[node name="MOney" type="RigidBody2D" unique_id=1071345961]
-physics_material_override = SubResource("PhysicsMaterial_l5sgv")
+[node name="Money" type="Area2D" unique_id=222172449]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_ximo3")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1270928631]
-texture_filter = 1
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1541395260]
 sprite_frames = SubResource("SpriteFrames_dlkee")
-frame_progress = 0.380085
+frame_progress = 0.24741632
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D" unique_id=1030775825]
-texture_filter = 1
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1562213969]
 shape = SubResource("CircleShape2D_8es5i")

@@ -615,7 +615,9 @@ texture_filter = 1
 position = Vector2(1.3750033, 22.124998)
 scale = Vector2(2.3593752, 2.203125)
 sprite_frames = SubResource("SpriteFrames_dlkee")
-animation = &"Idle"
+animation = &"death"
+frame = 5
+frame_progress = 1.0
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1918411569]
 texture_filter = 1

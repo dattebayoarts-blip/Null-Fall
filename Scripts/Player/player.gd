@@ -1,4 +1,5 @@
 extends CharacterBody2D
+signal died
 
 # Health/Lifes
 var Lifes = 5
@@ -20,6 +21,7 @@ var Lifes = 5
 @export var anim_jump := "jump"
 @export var anim_wall_jump := "Walljump"
 @export var anim_dash := "dash"          # falls back to Idle if it doesn't exist
+@export var anim_death := "death"
 
 # WallJump
 var is_wall_jumping := false
@@ -43,8 +45,8 @@ var air_dash_used := false
 
 func _ready() -> void:
 	animation.play("Idle")
-
-
+	
+	
 func _physics_process(delta: float) -> void:
 	var direction := Input.get_axis("ui_left", "ui_right")
 
@@ -66,7 +68,7 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	_update_animation(direction)
-	_fall_damage()
+	die()
 
 
 # Dash 
@@ -168,8 +170,9 @@ func _play(anim_name: String) -> void:
 
 			
 #Fall Guys
-func _fall_damage():
-	if global_position.y >= 450: 
-		_play("death")
-		get_tree().reload_current_scene()
+func die():
+	if global_position.y <= -450: 
+		_play(anim_death)
+	
+
 		

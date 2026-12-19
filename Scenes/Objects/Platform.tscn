@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ci5oxxvqjlyaq"]
 
-[ext_resource type="Script" uid="uid://bkofol2d8423x" path="res://Scenes/Objects/platform.gd" id="1_3nl8n"]
+[ext_resource type="Script" uid="uid://bkofol2d8423x" path="res://Scripts/Objects/platform.gd" id="1_3nl8n"]
 [ext_resource type="Texture2D" uid="uid://db0l1sgwwejts" path="res://Assets/Enviorment/4 Animated objects/Platform.png" id="1_iowda"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_6c5xn"]

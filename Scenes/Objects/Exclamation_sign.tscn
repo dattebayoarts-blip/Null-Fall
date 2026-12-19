@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bs4jajo0qojyq"]
+
+[ext_resource type="Texture2D" uid="uid://qwoud5wtl8hp" path="res://Assets/Enviorment/3 Objects/Pointer1.png" id="1_v5a6n"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_dlkee"]
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1886645712]
+physics_material_override = SubResource("PhysicsMaterial_dlkee")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=513012611]
+texture = ExtResource("1_v5a6n")

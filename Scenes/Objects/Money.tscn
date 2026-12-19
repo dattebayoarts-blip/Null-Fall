@@ -57,7 +57,7 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_8es5i"]
 radius = 6.0827627
 
-[node name="RigidBody2D" type="RigidBody2D" unique_id=1071345961]
+[node name="MOney" type="RigidBody2D" unique_id=1071345961]
 physics_material_override = SubResource("PhysicsMaterial_l5sgv")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1270928631]

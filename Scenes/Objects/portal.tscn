@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cpdljbjufx2fq"]
 
-[ext_resource type="Script" uid="uid://bwpdlsj215oxa" path="res://Scenes/Objects/portal.gd" id="1_j133l"]
+[ext_resource type="Script" uid="uid://bwpdlsj215oxa" path="res://Scripts/Objects/portal.gd" id="1_j133l"]
 [ext_resource type="Texture2D" uid="uid://wn6ex7228niv" path="res://Assets/Enviorment/portal-Sheet (1).png" id="1_yjf24"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_j133l"]

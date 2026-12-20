@@ -1,45 +1,28 @@
 [gd_scene format=3 uid="uid://bwdurf5wp01v3"]
 
-[ext_resource type="Script" uid="uid://bygwkgwjctsfs" path="res://Scripts/System/death_screen.gd" id="1_d3y8h"]
-[ext_resource type="Texture2D" uid="uid://86hfkgektwoc" path="res://Assets/violance-thriller.regular.webp" id="2_mypln"]
+[ext_resource type="Script" uid="uid://bygwkgwjctsfs" path="res://death_screen.gd" id="1_u28jg"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_5fcy7"]
+[sub_resource type="LabelSettings" id="LabelSettings_30dcm"]
 
-[node name="CanvasLayer" type="CanvasLayer" unique_id=447628977]
-layer = 10
-script = ExtResource("1_d3y8h")
+[node name="Death Screen" type="CanvasLayer" unique_id=261299810]
+script = ExtResource("1_u28jg")
 
-[node name="Control" type="Control" parent="." unique_id=380968162]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1067127175]
+offset_right = 175.0
+offset_bottom = 105.0
 
-[node name="ColorRect" type="ColorRect" parent="Control" unique_id=909435361]
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=1868564074]
 layout_mode = 0
-offset_right = 376.0
-offset_bottom = 213.0
-color = Color(0.56078434, 0.78039217, 1, 0.2)
+offset_right = 175.0
+offset_bottom = 104.0
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=543354989]
-layout_mode = 0
-offset_left = 2.0
-offset_right = 378.0
-offset_bottom = 212.0
-alignment = 1
+[node name="Label" type="Label" parent="ColorRect/VBoxContainer" unique_id=341701611]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 4.3866453, 1)
+text = "You died
+"
+label_settings = SubResource("LabelSettings_30dcm")
 
-[node name="retry" type="Button" parent="Control/VBoxContainer" unique_id=1568573135]
+[node name="Button" type="Button" parent="ColorRect/VBoxContainer" unique_id=1964262521]
 layout_mode = 2
 text = "Retry"
-icon = SubResource("ViewportTexture_5fcy7")
-
-[node name="Quit" type="Button" parent="Control/VBoxContainer" unique_id=1137240781]
-layout_mode = 2
-
-[node name="menu" type="Button" parent="Control/VBoxContainer" unique_id=590417266]
-layout_mode = 2
-
-[node name="Sprite2D" type="Sprite2D" parent="Control/VBoxContainer" unique_id=2132350316]
-position = Vector2(183.99998, 53.500004)
-scale = Vector2(0.5153374, 0.29545453)
-texture = ExtResource("2_mypln")

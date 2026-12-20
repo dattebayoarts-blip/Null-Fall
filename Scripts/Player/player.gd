@@ -1,8 +1,9 @@
 extends CharacterBody2D
 signal died
 
-# Health/Lifes
-var Lifes = 5
+# Death
+@onready var death_screen: CanvasLayer = $Death_Screen
+var is_dead := false
 
 # Collectables
 var Money = 0
@@ -13,8 +14,8 @@ var Money = 0
 @export_range(0, 1) var deceleration := 0.1
 
 # Jumping
-@export var JUMP_VELOCITY := -600.0
-@export var Wall_Jump_Velocity := -500.0
+@export var JUMP_VELOCITY := -400.0
+@export var Wall_Jump_Velocity := -400.0
 @export_range(0, 1) var deaceleration_at_jump_release := 0.5
 
 # Animation names
@@ -77,10 +78,12 @@ func _physics_process(delta: float) -> void:
 	_update_animation(direction)
 	die()
 	
+	#Death
+	if is_dead:
+		return
 
 
 # Dash 
-
 func _dash_input(direction: float) -> void:
 	
 	if not Input.is_action_just_pressed("dash"):
@@ -124,12 +127,11 @@ func _dash(delta: float) -> void:
 
 
 # Normal movement 
-
 func _apply_gravity(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 
-
+# Jump
 func _handle_jump() -> void:
 	if Input.is_action_just_pressed("ui_accept"):
 		if is_on_floor():
@@ -177,11 +179,22 @@ func _play(anim_name: String) -> void:
 		animation.play(anim_idle)
 
 			
-#Fall Guys
-func die():
-	if global_position.y <= -450: 
-		_play(anim_death)
-	
+#Death
+func die() -> void:
+	if is_dead:
+		return
+	if global_position.y >= 800:  
+		kill()
+
+func kill() -> void:
+	is_dead = true
+	velocity = Vector2.ZERO
+	_play(anim_death)
+	died.emit()
+	await get_tree().create_timer(0.8).timeout  # let the death animation play
+	death_screen.show_screen()
+
+# Collectables	
 func add_point(amount: int = 3) -> void:
 	Money += amount
 	_update_money_label()

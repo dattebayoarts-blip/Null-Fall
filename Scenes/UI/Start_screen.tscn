@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b3qxo1mqdl37b"]
 
-[ext_resource type="Script" uid="uid://dkcsp4sqathu3" path="res://Scenes/UI/start_screen.gd" id="1_3ckcp"]
+[ext_resource type="Script" uid="uid://dkcsp4sqathu3" path="res://Scripts/System/start_screen.gd" id="1_3ckcp"]
 
 [node name="Start screen" type="Node2D" unique_id=1829163039]
 script = ExtResource("1_3ckcp")

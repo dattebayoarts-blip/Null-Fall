@@ -630,8 +630,6 @@ transform = Transform2D(2.22, 0, 0, 2.22, 0, -75)
 position = Vector2(-1, 108)
 collision_layer = 15
 SPEED = 250.0
-JUMP_VELOCITY = -400.0
-Wall_Jump_Velocity = -400.0
 dash_speed = 800.0
 dash_max_distance = 200.0
 dash_curve = SubResource("Curve_s3wn1")
@@ -655,3 +653,4 @@ polygon = PackedVector2Array(3, 1, -36, 136, -29, 751, -3434, 747, -3445, -473, 
 [node name="Portal" parent="." unique_id=666869654 instance=ExtResource("7_hoeve")]
 position = Vector2(1929, 210)
 scale = Vector2(2, 2)
+next_level = "uid://dqg1gps7m37hy"

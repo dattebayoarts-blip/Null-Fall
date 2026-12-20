@@ -12,5 +12,6 @@ func show_screen() -> void:
 	get_tree().paused = true
 
 func _on_retry_pressed() -> void:
+	GameState.restore_level_start()
 	get_tree().paused = false
 	get_tree().reload_current_scene()

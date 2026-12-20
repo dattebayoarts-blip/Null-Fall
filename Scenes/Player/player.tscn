@@ -602,9 +602,8 @@ animations = [{
 "speed": 9.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hdl7r"]
-radius = 17.0
-height = 72.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dbq10"]
+size = Vector2(40, 76)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_eg5pb"]
 atlas = ExtResource("15_dey5f")
@@ -668,9 +667,7 @@ texture_filter = 1
 position = Vector2(1.3750033, 22.124998)
 scale = Vector2(2.3593752, 2.203125)
 sprite_frames = SubResource("SpriteFrames_dlkee")
-animation = &"death"
-frame = 5
-frame_progress = 1.0
+animation = &"Idle"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1918411569]
 texture_filter = 1
@@ -687,8 +684,8 @@ drag_top_margin = 0.1
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1637568005]
 texture_filter = 1
-position = Vector2(4, 39)
-shape = SubResource("CapsuleShape2D_hdl7r")
+position = Vector2(6, 37)
+shape = SubResource("RectangleShape2D_dbq10")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1721008179]
 

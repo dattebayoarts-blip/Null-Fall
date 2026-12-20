@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bwdurf5wp01v3"]
 
-[ext_resource type="Script" uid="uid://bygwkgwjctsfs" path="res://death_screen.gd" id="1_u28jg"]
+[ext_resource type="Script" uid="uid://bygwkgwjctsfs" path="res://Scripts/System/death_screen.gd" id="1_u28jg"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_30dcm"]
 
@@ -10,6 +10,7 @@ script = ExtResource("1_u28jg")
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1067127175]
 offset_right = 175.0
 offset_bottom = 105.0
+color = Color(0.042424083, 0.016594328, 0.25208116, 1)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=1868564074]
 layout_mode = 0
@@ -22,6 +23,8 @@ theme_override_colors/font_color = Color(0, 0, 4.3866453, 1)
 text = "You died
 "
 label_settings = SubResource("LabelSettings_30dcm")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Button" type="Button" parent="ColorRect/VBoxContainer" unique_id=1964262521]
 layout_mode = 2

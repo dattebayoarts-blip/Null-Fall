@@ -208,15 +208,15 @@ texture_region_size = Vector2i(32, 32)
 15:8/0 = 0
 15:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 18:8/0 = 0
-18:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.248211, 16, -6.631342, 16, 8.173515, -16, 7.248211)
+18:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.5566463, 16, -7.5566463, 16, 7.865082, 16, 7.5566483, -16, 7.865082)
 19:8/0 = 0
 19:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 22:8/0 = 0
-22:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.248211, 16, -6.631342, 16, 8.173515, -16, 7.248211)
+22:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.5566463, 16, -7.5566463, 16, 7.865082, 16, 7.5566483, -16, 7.865082)
 23:8/0 = 0
 23:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 26:8/0 = 0
-26:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.248211, 16, -6.631342, 16, 8.173515, -16, 7.248211)
+26:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.5566463, 16, -7.5566463, 16, 7.865082, 16, 7.5566483, -16, 7.865082)
 27:8/0 = 0
 27:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 30:8/0 = 0
@@ -507,11 +507,11 @@ texture_region_size = Vector2i(32, 32)
 16:8/0 = 0
 16:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.248211, 16, -6.631342, 16, 8.173515, -16, 7.248211)
 20:8/0 = 0
-20:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.248211, 16, -6.631342, 16, 8.173515, -16, 7.248211)
+20:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.5566463, 16, -7.5566463, 16, 7.865082, 16, 7.5566483, -16, 7.865082)
 24:8/0 = 0
-24:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.248211, 16, -6.631342, 16, 8.173515, -16, 7.248211)
+24:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.5566463, 16, -7.5566463, 16, 7.865082, 16, 7.5566483, -16, 7.865082)
 28:8/0 = 0
-28:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.248211, 16, -6.631342, 16, 8.173515, -16, 7.248211)
+28:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -7.5566463, 16, -7.5566463, 16, 7.865082, 16, 7.5566483, -16, 7.865082)
 
 [sub_resource type="TileSet" id="TileSet_dbq10"]
 tile_size = Vector2i(32, 32)
@@ -525,118 +525,156 @@ distance = -63.595486
 [node name="Level 01" type="Node2D" unique_id=1054295427]
 
 [node name="Money" parent="." unique_id=222172449 instance=ExtResource("1_dbq10")]
-position = Vector2(1403, 58)
+position = Vector2(1445, 57)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money15" parent="." unique_id=622879836 instance=ExtResource("1_dbq10")]
 position = Vector2(2283, -67)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money25" parent="." unique_id=571737778 instance=ExtResource("1_dbq10")]
 position = Vector2(2283, -67)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money26" parent="." unique_id=867438859 instance=ExtResource("1_dbq10")]
 position = Vector2(2283, -67)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money27" parent="." unique_id=667056286 instance=ExtResource("1_dbq10")]
 position = Vector2(3051, 191)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money28" parent="." unique_id=797476007 instance=ExtResource("1_dbq10")]
 position = Vector2(2798, 122)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money29" parent="." unique_id=1272769547 instance=ExtResource("1_dbq10")]
 position = Vector2(2597, 224)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money30" parent="." unique_id=967675360 instance=ExtResource("1_dbq10")]
 position = Vector2(2581, 224)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money31" parent="." unique_id=2091877642 instance=ExtResource("1_dbq10")]
 position = Vector2(2569, 223)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money32" parent="." unique_id=406948233 instance=ExtResource("1_dbq10")]
 position = Vector2(2573, 218)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money33" parent="." unique_id=665473822 instance=ExtResource("1_dbq10")]
 position = Vector2(2553, 223)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money34" parent="." unique_id=684497418 instance=ExtResource("1_dbq10")]
 position = Vector2(2457, 124)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money35" parent="." unique_id=330547234 instance=ExtResource("1_dbq10")]
 position = Vector2(2438, 123)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money36" parent="." unique_id=1345499364 instance=ExtResource("1_dbq10")]
 position = Vector2(2386, -33)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money37" parent="." unique_id=1380649646 instance=ExtResource("1_dbq10")]
 position = Vector2(2353, -33)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money16" parent="." unique_id=1607483450 instance=ExtResource("1_dbq10")]
 position = Vector2(2259, -71)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money17" parent="." unique_id=1729674776 instance=ExtResource("1_dbq10")]
 position = Vector2(1882, 27)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money18" parent="." unique_id=1438014468 instance=ExtResource("1_dbq10")]
-position = Vector2(1373, 57)
+position = Vector2(1413, 56)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money19" parent="." unique_id=221039569 instance=ExtResource("1_dbq10")]
-position = Vector2(1682, 183)
+position = Vector2(1682, 126)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money22" parent="." unique_id=680254345 instance=ExtResource("1_dbq10")]
-position = Vector2(1682, 183)
+position = Vector2(1676, 133)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money23" parent="." unique_id=920491909 instance=ExtResource("1_dbq10")]
-position = Vector2(1682, 183)
+position = Vector2(1679, 132)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money24" parent="." unique_id=1264921329 instance=ExtResource("1_dbq10")]
-position = Vector2(1682, 183)
+position = Vector2(1678, 132)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money20" parent="." unique_id=390383605 instance=ExtResource("1_dbq10")]
 position = Vector2(1613, -66)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money21" parent="." unique_id=1640602570 instance=ExtResource("1_dbq10")]
 position = Vector2(1586, -66)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money2" parent="." unique_id=358725574 instance=ExtResource("1_dbq10")]
 position = Vector2(1681, 128)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money3" parent="." unique_id=605273836 instance=ExtResource("1_dbq10")]
-position = Vector2(1322, 57)
+position = Vector2(1377, 58)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money4" parent="." unique_id=2028286583 instance=ExtResource("1_dbq10")]
-position = Vector2(1296, 59)
+position = Vector2(1344, 59.000004)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money5" parent="." unique_id=2120066233 instance=ExtResource("1_dbq10")]
-position = Vector2(1215, 58)
+position = Vector2(1342, 58)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money6" parent="." unique_id=855637549 instance=ExtResource("1_dbq10")]
-position = Vector2(1186, 68)
+position = Vector2(1194, 68)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money7" parent="." unique_id=1972088219 instance=ExtResource("1_dbq10")]
 position = Vector2(1158, 95)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money8" parent="." unique_id=1729158265 instance=ExtResource("1_dbq10")]
-position = Vector2(1133, 130)
+position = Vector2(1135, 120)
+scale = Vector2(1.5, 1.5)
+
+[node name="Money11" parent="." unique_id=1161213401 instance=ExtResource("1_dbq10")]
+position = Vector2(1082, 222)
+scale = Vector2(1.5, 1.5)
+
+[node name="Money12" parent="." unique_id=1989224329 instance=ExtResource("1_dbq10")]
+position = Vector2(998, 245.00002)
+scale = Vector2(1.5, 1.5)
+
+[node name="Money13" parent="." unique_id=556585530 instance=ExtResource("1_dbq10")]
+position = Vector2(1023, 242.00002)
+scale = Vector2(1.5, 1.5)
+
+[node name="Money14" parent="." unique_id=462922910 instance=ExtResource("1_dbq10")]
+position = Vector2(1046, 244)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money9" parent="." unique_id=1203036388 instance=ExtResource("1_dbq10")]
 position = Vector2(1119, 169)
+scale = Vector2(1.5, 1.5)
 
 [node name="Money10" parent="." unique_id=1432734919 instance=ExtResource("1_dbq10")]
 position = Vector2(1107, 201)
-
-[node name="Money11" parent="." unique_id=1161213401 instance=ExtResource("1_dbq10")]
-position = Vector2(1079, 222)
-
-[node name="Money12" parent="." unique_id=1989224329 instance=ExtResource("1_dbq10")]
-position = Vector2(1140, 248)
-
-[node name="Money13" parent="." unique_id=556585530 instance=ExtResource("1_dbq10")]
-position = Vector2(1102, 248)
-
-[node name="Money14" parent="." unique_id=462922910 instance=ExtResource("1_dbq10")]
-position = Vector2(1070, 246)
+scale = Vector2(1.5, 1.5)
 
 [node name="player" parent="." unique_id=407256970 instance=ExtResource("1_66ail")]
 position = Vector2(-28, 139)
+dash_speed = 800.0
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1185547332]
 tile_set = SubResource("TileSet_dbq10")
@@ -649,7 +687,7 @@ scale = Vector2(2.5, 2.5)
 shape = SubResource("WorldBoundaryShape2D_taws2")
 
 [node name="Portal" parent="." unique_id=666869654 instance=ExtResource("3_ni7lu")]
-position = Vector2(-50, 179)
+position = Vector2(-75, 174)
 scale = Vector2(2, 2)
 next_level = "uid://c164toxpxv00o"
 

@@ -9,6 +9,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 
 func _on_start_game_pressed() -> void:
+	GameState.new_game()
 	get_tree().change_scene_to_file("res://Scenes/Levels/Level00.tscn")
 
 func _on_continue_game_pressed() -> void:

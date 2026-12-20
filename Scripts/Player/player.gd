@@ -5,18 +5,18 @@ signal died
 @onready var death_screen: CanvasLayer = $Death_Screen
 var is_dead := false
 
-# Collectables
-var Money = 0
 
 # Movement
 @export var SPEED := 300.0
 @export_range(0, 1) var acceleration := 0.1
 @export_range(0, 1) var deceleration := 0.1
 
+
 # Jumping
 @export var JUMP_VELOCITY := -400.0
 @export var Wall_Jump_Velocity := -400.0
 @export_range(0, 1) var deaceleration_at_jump_release := 0.5
+
 
 # Animation names
 @export_group("Animations")
@@ -27,6 +27,7 @@ var Money = 0
 @export var anim_dash := "dash"          # falls back to Idle if it doesn't exist
 @export var anim_death := "death"
 @export var anim_money := "default"
+
 
 # WallJump
 var is_wall_jumping := false
@@ -53,6 +54,7 @@ func _ready() -> void:
 	_play(anim_idle)
 	_play(anim_money)
 	_update_money_label()
+	GameState.start_level()
 	
 	
 func _physics_process(delta: float) -> void:
@@ -196,9 +198,9 @@ func kill() -> void:
 
 # Collectables	
 func add_point(amount: int = 3) -> void:
-	Money += amount
+	GameState.money += amount
 	_update_money_label()
 
 func _update_money_label() -> void:
-	Money_Lable.text = ": %d" % Money
+	Money_Lable.text = ": %d" % GameState.money
 		

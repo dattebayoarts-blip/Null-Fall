@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://c2einb0i2aoci" path="res://Scenes/Background/Parallax_background.tscn" id="1_ydd2t"]
 [ext_resource type="Texture2D" uid="uid://dfvils7sxsat1" path="res://Assets/Enviorment/3 Objects/Pointer2.png" id="2_5swe1"]
 [ext_resource type="Texture2D" uid="uid://b5gmpho6vr6w" path="res://Assets/Enviorment/The Tileset.png" id="4_s3wn1"]
+[ext_resource type="PackedScene" uid="uid://cpdljbjufx2fq" path="res://Scenes/Objects/portal.tscn" id="7_hoeve"]
 
 [sub_resource type="Curve" id="Curve_s3wn1"]
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.5, 1), -0.023021324, -0.023021324, 0, 0, Vector2(0.50001, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.5), -3.0826576, -3.0826576, 0, 0]
@@ -540,6 +541,14 @@ scale = Vector2(1.5, 1.5)
 position = Vector2(1650, 172)
 scale = Vector2(1.5, 1.5)
 
+[node name="Money16" parent="." unique_id=1791959950 instance=ExtResource("1_5swe1")]
+position = Vector2(1711, 207)
+scale = Vector2(1.5, 1.5)
+
+[node name="Money17" parent="." unique_id=235301160 instance=ExtResource("1_5swe1")]
+position = Vector2(1680, 208)
+scale = Vector2(1.5, 1.5)
+
 [node name="Money10" parent="." unique_id=2031685822 instance=ExtResource("1_5swe1")]
 position = Vector2(1615, 146)
 scale = Vector2(1.5, 1.5)
@@ -612,15 +621,10 @@ position = Vector2(1455, 234.5)
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("1_12xfw")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1041269530]
-
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1569913919]
-polygon = PackedVector2Array(-853, 219, -833, 285, -846, -309, -876, -324, -878, 214)
-
 [node name="ParallaxBackground" parent="." unique_id=756046269 instance=ExtResource("1_ydd2t")]
-offset = Vector2(0, 200)
+offset = Vector2(0, -75)
 scale = Vector2(2.22, 2.22)
-transform = Transform2D(2.22, 0, 0, 2.22, 0, 200)
+transform = Transform2D(2.22, 0, 0, 2.22, 0, -75)
 
 [node name="player" parent="." unique_id=407256970 instance=ExtResource("1_oqstb")]
 position = Vector2(-1, 108)
@@ -641,3 +645,13 @@ layer_0/tile_data = PackedInt32Array(589804, 851968, 2, 589805, 851968, 2, 58980
 position = Vector2(-2.0000002, 93)
 scale = Vector2(2.5, 2.5)
 shape = SubResource("WorldBoundaryShape2D_8es5i")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2054880065]
+position = Vector2(1987, 114)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=640731917]
+polygon = PackedVector2Array(3, 1, -36, 136, -29, 751, -3434, 747, -3445, -473, 53, -600, 35, -135, 172, -144, 225, -1040, -3446, -827, -3730, 932, 533, 949, 104, -152)
+
+[node name="Portal" parent="." unique_id=666869654 instance=ExtResource("7_hoeve")]
+position = Vector2(1929, 210)
+scale = Vector2(2, 2)

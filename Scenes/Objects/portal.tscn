@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://cpdljbjufx2fq"]
+
+[ext_resource type="Script" uid="uid://bwpdlsj215oxa" path="res://Scenes/Objects/portal.gd" id="1_j133l"]
+[ext_resource type="Texture2D" uid="uid://wn6ex7228niv" path="res://Assets/Enviorment/portal-Sheet (1).png" id="1_yjf24"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j133l"]
+atlas = ExtResource("1_yjf24")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i8tnu"]
+atlas = ExtResource("1_yjf24")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xstie"]
+atlas = ExtResource("1_yjf24")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ay4y"]
+atlas = ExtResource("1_yjf24")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0wrax"]
+atlas = ExtResource("1_yjf24")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvtky"]
+atlas = ExtResource("1_yjf24")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_30g0f"]
+atlas = ExtResource("1_yjf24")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xxw1h"]
+atlas = ExtResource("1_yjf24")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dlkee"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j133l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i8tnu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xstie")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ay4y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0wrax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pvtky")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_30g0f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xxw1h")
+}],
+"loop": 1,
+"name": &"portal anim",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8es5i"]
+radius = 8.0
+height = 42.0
+
+[node name="Portal" type="Area2D" unique_id=666869654]
+script = ExtResource("1_j133l")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1184075677]
+sprite_frames = SubResource("SpriteFrames_dlkee")
+animation = &"portal anim"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=383643121]
+position = Vector2(-4, 1)
+shape = SubResource("CapsuleShape2D_8es5i")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

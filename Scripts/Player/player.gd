@@ -4,7 +4,7 @@ signal died
 # Health/Lifes
 var Lifes = 5
 
-#Collectables
+# Collectables
 var Money = 0
 
 # Movement

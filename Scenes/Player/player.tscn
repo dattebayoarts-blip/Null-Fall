@@ -699,6 +699,7 @@ offset_right = 116.0
 offset_bottom = 53.0
 size_flags_horizontal = 0
 size_flags_vertical = 8
+theme_override_colors/font_color = Color(0.080265336, 0.10164485, 0.12631154, 1)
 theme_override_font_sizes/font_size = 30
 vertical_alignment = 2
 

@@ -85,10 +85,11 @@ scale = Vector2(2.1562495, 2.4374995)
 shape = SubResource("RectangleShape2D_3qlbx")
 
 [node name="instruction" type="Label" parent="." unique_id=1913295119]
-offset_left = -60.999996
-offset_top = -41.999992
-offset_right = 78.0
-offset_bottom = -18.999992
+offset_left = -99.0
+offset_top = -56.0
+offset_right = 40.0
+offset_bottom = -33.0
+scale = Vector2(1.5, 1.5)
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 text = "Press \"W\" to open"
 horizontal_alignment = 1

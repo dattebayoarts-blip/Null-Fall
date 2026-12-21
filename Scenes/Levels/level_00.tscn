@@ -628,8 +628,8 @@ scale = Vector2(2.22, 2.22)
 transform = Transform2D(2.22, 0, 0, 2.22, 0, -75)
 
 [node name="Chest" parent="." unique_id=1400736635 instance=ExtResource("8_mwpmy")]
-position = Vector2(-639, 224)
-scale = Vector2(0.5, 0.5)
+position = Vector2(-678, 210.00002)
+scale = Vector2(0.75, 0.75)
 
 [node name="player" parent="." unique_id=407256970 instance=ExtResource("1_oqstb")]
 position = Vector2(-1, 108)

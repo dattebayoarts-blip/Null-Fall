@@ -37,5 +37,5 @@ func open_chest() -> void:
 	sprite.play("default")
 	hint.text = "+%d" % amount
 	hint.visible = true
-	await get_tree().create_timer(1.5).timeout
+	await get_tree().create_timer(3).timeout
 	hint.visible = false

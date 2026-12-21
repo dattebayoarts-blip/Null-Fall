@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://wn6ex7228niv"
-path="res://.godot/imported/portal-Sheet (1).png-613fb9bb740d930c39e97f182209b8cc.ctex"
+uid="uid://b4kw525mb8iyn"
+path="res://.godot/imported/Info col_Square Button.png-0b861b12ec1f96e8a90c64601ec77c80.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Enviorment/portal-Sheet (1).png"
-dest_files=["res://.godot/imported/portal-Sheet (1).png-613fb9bb740d930c39e97f182209b8cc.ctex"]
+source_file="res://Assets/UI/Menu Buttons/Square Buttons/Colored Square Buttons/Info col_Square Button.png"
+dest_files=["res://.godot/imported/Info col_Square Button.png-0b861b12ec1f96e8a90c64601ec77c80.ctex"]
 
 [params]
 

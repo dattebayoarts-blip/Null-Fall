@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dakmicofprqmv"]
+
+[ext_resource type="Script" uid="uid://bt6a5hfnq4n1o" path="res://Scripts/System/pause_menu.gd" id="1_1u6se"]
+[ext_resource type="Texture2D" uid="uid://v1dun2pjdefb" path="res://Assets/UI/Menu Buttons/Large Buttons/Colored Large Buttons/Resume  col_Button.png" id="1_de5bs"]
+[ext_resource type="Texture2D" uid="uid://8o673cq0grba" path="res://Assets/UI/Menu Buttons/Large Buttons/Large Buttons/Resume Button.png" id="2_1u6se"]
+[ext_resource type="Texture2D" uid="uid://dnpo7okkrxed8" path="res://Assets/UI/Menu Buttons/Large Buttons/Colored Large Buttons/New Game  col_Button.png" id="3_out5v"]
+[ext_resource type="Texture2D" uid="uid://6wp15d1ilr3s" path="res://Assets/UI/Menu Buttons/Large Buttons/Large Buttons/New game Button.png" id="4_jq7um"]
+[ext_resource type="Texture2D" uid="uid://fa1kx5p3xu3p" path="res://Assets/UI/Menu Buttons/Large Buttons/Colored Large Buttons/Quit  col_Button.png" id="5_oyu0w"]
+[ext_resource type="Texture2D" uid="uid://eltfad1refux" path="res://Assets/UI/Menu Buttons/Large Buttons/Large Buttons/Quit Button.png" id="6_x4ahv"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_b0dg4"]
+
+[sub_resource type="Animation" id="Animation_wc6xi"]
+resource_name = "blur"
+length = 0.3
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vs1r6"]
+_data = {
+&"blur": SubResource("Animation_wc6xi")
+}
+
+[node name="Pause menu" type="CanvasLayer" unique_id=787199288]
+script = ExtResource("1_1u6se")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=835547393]
+material = SubResource("ShaderMaterial_b0dg4")
+offset_right = 1285.0
+offset_bottom = 724.0
+color = Color(0, 0, 0, 0.34509805)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=1946034130]
+layout_mode = 0
+offset_left = 475.0
+offset_top = 200.0
+offset_right = 1075.0
+offset_bottom = 808.0
+scale = Vector2(0.5, 0.5)
+
+[node name="Resume" type="TextureButton" parent="ColorRect/VBoxContainer" unique_id=1263020734]
+layout_mode = 2
+texture_normal = ExtResource("1_de5bs")
+texture_hover = ExtResource("2_1u6se")
+
+[node name="New_Game" type="TextureButton" parent="ColorRect/VBoxContainer" unique_id=1130948717]
+layout_mode = 2
+texture_normal = ExtResource("3_out5v")
+texture_hover = ExtResource("4_jq7um")
+
+[node name="Quit" type="TextureButton" parent="ColorRect/VBoxContainer" unique_id=246252054]
+layout_mode = 2
+texture_normal = ExtResource("5_oyu0w")
+texture_hover = ExtResource("6_x4ahv")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=416669829]
+libraries/ = SubResource("AnimationLibrary_vs1r6")

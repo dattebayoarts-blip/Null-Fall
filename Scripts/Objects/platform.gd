@@ -1,12 +1,22 @@
-extends RigidBody2D
+extends StaticBody2D
 
-@onready var animation = $AnimatedSprite2D
-# Called when the node enters the scene tree for the first time.
+@export var visible_time := 1.0
+@export var hidden_time := 1.0
+@export var start_delay := 0.0
 
-func _ready() -> void:
-	animation.play("default")
+@onready var shape: CollisionShape2D = $CollisionShape2D
 
+func _ready():
+	await wait(start_delay)
+	while true:
+		await wait(visible_time)
+		set_active(false)
+		await wait(hidden_time)
+		set_active(true)
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func wait(seconds: float):
+	await get_tree().create_timer(seconds, false).timeout
+
+func set_active(active: bool):
+	visible = active
+	shape.set_deferred("disabled", not active)

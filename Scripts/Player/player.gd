@@ -8,7 +8,7 @@ var is_dead := false
 
 
 # Movement
-@export var SPEED := 300.0
+@export var SPEED := 250.0
 @export_range(0, 1) var acceleration := 0.1
 @export_range(0, 1) var deceleration := 0.1
 

@@ -5,7 +5,7 @@ func _ready() -> void:
 
 func _on_start_pressed() -> void:
 	GameState.new_game()
-	get_tree().change_scene_to_file("res://Scenes/Levels/Level00.tscn")
+	get_tree().change_scene_to_file("res://Scenes/Levels/level_00.tscn")
 
 func _on_options_pressed() -> void:
 	pass

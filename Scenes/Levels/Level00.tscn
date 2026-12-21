@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dfvils7sxsat1" path="res://Assets/Enviorment/3 Objects/Pointer2.png" id="2_5swe1"]
 [ext_resource type="Texture2D" uid="uid://b5gmpho6vr6w" path="res://Assets/Enviorment/The Tileset.png" id="4_s3wn1"]
 [ext_resource type="PackedScene" uid="uid://cpdljbjufx2fq" path="res://Scenes/Objects/portal.tscn" id="7_hoeve"]
+[ext_resource type="PackedScene" uid="uid://d3iul8fkh0jba" path="res://Scenes/Objects/Chest.tscn" id="8_mwpmy"]
 
 [sub_resource type="Curve" id="Curve_s3wn1"]
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.5, 1), -0.023021324, -0.023021324, 0, 0, Vector2(0.50001, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.5), -3.0826576, -3.0826576, 0, 0]
@@ -625,6 +626,10 @@ texture = ExtResource("1_12xfw")
 offset = Vector2(0, -75)
 scale = Vector2(2.22, 2.22)
 transform = Transform2D(2.22, 0, 0, 2.22, 0, -75)
+
+[node name="Chest" parent="." unique_id=1400736635 instance=ExtResource("8_mwpmy")]
+position = Vector2(-639, 224)
+scale = Vector2(0.5, 0.5)
 
 [node name="player" parent="." unique_id=407256970 instance=ExtResource("1_oqstb")]
 position = Vector2(-1, 108)

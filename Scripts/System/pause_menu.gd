@@ -42,12 +42,14 @@ func _on_resume_pressed() -> void:
 	if has_node("/root/GameState"):
 		get_node("/root/GameState").restore_level_start()
 	resume()
-	get_tree().reload_current_scene()
 
 
 func _on_new_game_pressed() -> void:
+	if has_node("/root/GameState"):
+		get_node("/root/GameState").new_game()
+		resume()
 	get_tree().change_scene_to_file("res://Scenes/Levels/Level00.tscn")
-
+	
 
 func _on_quit_pressed() -> void:
 	resume()

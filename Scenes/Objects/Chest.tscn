@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://d3iul8fkh0jba"]
 
+[ext_resource type="Script" uid="uid://bk833sqwul08x" path="res://Scripts/Objects/chest.gd" id="1_3qlbx"]
 [ext_resource type="Texture2D" uid="uid://dyqh4equl4uc4" path="res://Assets/Enviorment/4 Animated objects/Chest.png" id="1_wug8n"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3qlbx"]
@@ -34,7 +35,7 @@ region = Rect2(192, 0, 32, 32)
 atlas = ExtResource("1_wug8n")
 region = Rect2(224, 0, 32, 32)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_dlkee"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_wug8n"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -66,26 +67,28 @@ animations = [{
 "speed": 8.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_dlkee"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3qlbx"]
 size = Vector2(26.695652, 22.153847)
 
-[node name="RigidBody2D" type="RigidBody2D" unique_id=818299070]
-texture_filter = 1
+[node name="Chest" type="Area2D" unique_id=1400736635]
+collision_layer = 5
+script = ExtResource("1_3qlbx")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=411196078]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1470881396]
 position = Vector2(3.8146973e-06, 23)
 scale = Vector2(2.15625, 2.4375)
-sprite_frames = SubResource("SpriteFrames_dlkee")
+sprite_frames = SubResource("SpriteFrames_wug8n")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D" unique_id=2027045230]
-position = Vector2(-0.36232048, 4.102561)
-scale = Vector2(0.9999998, 0.9999998)
-shape = SubResource("RectangleShape2D_dlkee")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1890581608]
+position = Vector2(-0.78124964, 32.999992)
+scale = Vector2(2.1562495, 2.4374995)
+shape = SubResource("RectangleShape2D_3qlbx")
 
-[node name="Label" type="Label" parent="." unique_id=1521517068]
-offset_left = -61.0
-offset_top = -42.0
+[node name="instruction" type="Label" parent="." unique_id=1913295119]
+offset_left = -60.999996
+offset_top = -41.999992
 offset_right = 78.0
-offset_bottom = -19.0
+offset_bottom = -18.999992
+theme_override_colors/font_color = Color(1, 1, 1, 1)
 text = "Press \"W\" to open"
 horizontal_alignment = 1

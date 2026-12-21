@@ -3,13 +3,15 @@
 [ext_resource type="Script" uid="uid://bygwkgwjctsfs" path="res://Scripts/System/death_screen.gd" id="1_u28jg"]
 [ext_resource type="Texture2D" uid="uid://dnpo7okkrxed8" path="res://Assets/UI/Menu Buttons/Large Buttons/Colored Large Buttons/New Game  col_Button.png" id="2_68xsb"]
 [ext_resource type="Texture2D" uid="uid://6wp15d1ilr3s" path="res://Assets/UI/Menu Buttons/Large Buttons/Large Buttons/New game Button.png" id="3_65cmr"]
+[ext_resource type="Texture2D" uid="uid://fa1kx5p3xu3p" path="res://Assets/UI/Menu Buttons/Large Buttons/Colored Large Buttons/Quit  col_Button.png" id="4_gjw0p"]
+[ext_resource type="Texture2D" uid="uid://eltfad1refux" path="res://Assets/UI/Menu Buttons/Large Buttons/Large Buttons/Quit Button.png" id="5_qofgd"]
 
 [node name="Death Screen" type="CanvasLayer" unique_id=261299810]
 script = ExtResource("1_u28jg")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1067127175]
-offset_right = 1573.0
-offset_bottom = 947.0
+offset_right = 1280.0
+offset_bottom = 721.0
 color = Color(0, 0, 0, 0.42352942)
 
 [node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=1868564074]
@@ -18,8 +20,17 @@ offset_left = 500.0
 offset_top = 250.0
 offset_right = 1100.0
 offset_bottom = 450.0
+scale = Vector2(0.5, 0.5)
 
-[node name="New Game" type="TextureButton" parent="ColorRect/VBoxContainer" unique_id=1597251003]
+[node name="RetryButton" type="TextureButton" parent="ColorRect/VBoxContainer" unique_id=1597251003]
 layout_mode = 2
 texture_normal = ExtResource("2_68xsb")
 texture_hover = ExtResource("3_65cmr")
+
+[node name="QuitButton" type="TextureButton" parent="ColorRect/VBoxContainer" unique_id=1556880413]
+layout_mode = 2
+texture_normal = ExtResource("4_gjw0p")
+texture_hover = ExtResource("5_qofgd")
+
+[connection signal="pressed" from="ColorRect/VBoxContainer/RetryButton" to="." method="_on_retry_button_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

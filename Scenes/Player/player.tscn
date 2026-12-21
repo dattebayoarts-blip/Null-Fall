@@ -16,6 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://c7rjq1756oksy" path="res://Assets/Charecters/protagonist/2 Punk/Punk_run_attack.png" id="12_jincj"]
 [ext_resource type="Texture2D" uid="uid://b5f1elys7siiu" path="res://Assets/Enviorment/4 Animated objects/Money.png" id="15_dey5f"]
 [ext_resource type="PackedScene" uid="uid://bwdurf5wp01v3" path="res://Scenes/UI/death_screen.tscn" id="16_r5xpd"]
+[ext_resource type="PackedScene" uid="uid://dakmicofprqmv" path="res://Scenes/UI/Pause_menu.tscn" id="17_ks1b7"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_06tpx"]
 atlas = ExtResource("1_oikmp")
@@ -709,3 +710,5 @@ sprite_frames = SubResource("SpriteFrames_r5xpd")
 frame_progress = 0.77289474
 
 [node name="Death Screen" parent="." unique_id=261299810 instance=ExtResource("16_r5xpd")]
+
+[node name="Pause menu" parent="." unique_id=787199288 instance=ExtResource("17_ks1b7")]

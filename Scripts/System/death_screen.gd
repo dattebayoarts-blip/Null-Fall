@@ -1,6 +1,6 @@
 extends CanvasLayer
 
-@onready var retry_button: Button = $ColorRect/VBoxContainer/RetryButton
+@onready var retry_button: Button = find_children("*", "Button", true, false)[0]
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS  # so the button works while the game is paused

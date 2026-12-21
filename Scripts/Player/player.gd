@@ -2,7 +2,8 @@ extends CharacterBody2D
 signal died
 
 # Death
-@onready var death_screen: CanvasLayer = $Death_Screen
+const DEATH_SCREEN_SCENE := preload("res://Scenes/UI/death_screen.tscn")
+var death_screen: CanvasLayer
 var is_dead := false
 
 
@@ -51,6 +52,12 @@ var air_dash_used := false
 
 func _ready() -> void:
 	add_to_group("player")
+	death_screen = get_node_or_null("Death_Screen")
+	
+	if death_screen == null:
+		death_screen = DEATH_SCREEN_SCENE.instantiate()
+		add_child(death_screen)
+	
 	_play(anim_idle)
 	_play(anim_money)
 	_update_money_label()
@@ -194,6 +201,7 @@ func kill() -> void:
 	_play(anim_death)
 	died.emit()
 	await get_tree().create_timer(0.8).timeout  # let the death animation play
+
 	death_screen.show_screen()
 
 # Collectables	
@@ -203,4 +211,9 @@ func add_point(amount: int = 3) -> void:
 
 func _update_money_label() -> void:
 	Money_Lable.text = ": %d" % GameState.money
-		
+	
+# Pause menu
+func _input(event: InputEvent) -> void:
+	if Input.is_action_pressed("Pause"):
+		get_tree().paused = true
+		get_tree().change_scene_to_file("res://Scenes/UI/Pause menu.tscn")	

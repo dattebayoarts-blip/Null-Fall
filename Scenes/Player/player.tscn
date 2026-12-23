@@ -228,19 +228,19 @@ region = Rect2(48, 0, 24, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0a2xn"]
 atlas = ExtResource("9_rcvs5")
-region = Rect2(0, 0, 48, 48)
+region = Rect2(0, 0, 24, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_grehw"]
 atlas = ExtResource("9_rcvs5")
-region = Rect2(48, 0, 48, 48)
+region = Rect2(48, 0, 24, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vn8q6"]
 atlas = ExtResource("9_rcvs5")
-region = Rect2(96, 0, 48, 48)
+region = Rect2(96, 0, 24, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8vj0r"]
 atlas = ExtResource("9_rcvs5")
-region = Rect2(144, 0, 48, 48)
+region = Rect2(144, 0, 24, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_j7g5o"]
 atlas = ExtResource("10_h8ma5")
@@ -524,10 +524,10 @@ animations = [{
 "duration": 1.3,
 "texture": SubResource("AtlasTexture_grehw")
 }, {
-"duration": 1.0,
+"duration": 2.0,
 "texture": SubResource("AtlasTexture_vn8q6")
 }, {
-"duration": 1.0,
+"duration": 2.0,
 "texture": SubResource("AtlasTexture_8vj0r")
 }],
 "loop": 0,
@@ -669,7 +669,9 @@ texture_filter = 1
 position = Vector2(1.3750033, 22.124998)
 scale = Vector2(2.3593752, 2.203125)
 sprite_frames = SubResource("SpriteFrames_dlkee")
-animation = &"Idle"
+animation = &"jump"
+frame = 3
+frame_progress = 1.0
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1918411569]
 texture_filter = 1

@@ -48,7 +48,7 @@ func _on_new_game_pressed() -> void:
 	if has_node("/root/GameState"):
 		get_node("/root/GameState").new_game()
 		resume()
-	get_tree().change_scene_to_file("res://Scenes/Levels/Level00.tscn")
+	get_tree().change_scene_to_file("res://Scenes/Levels/level_00.tscn")
 	
 
 func _on_quit_pressed() -> void:

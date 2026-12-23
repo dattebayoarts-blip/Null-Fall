@@ -4,11 +4,9 @@ Null // Fall
 
 A 2D platformer set in a retro sci-fi industrial complex. You are trying to escape, find out how you got here, and find out what keeps you from leaving.
 
-Status: in development. Things will change, and some systems are unfinished (see the [roadmap](#roadmap)).
+Status: in development. Things will change, and some systems are unfinished (see the [Plans](#Plans)).
 
-
-
- Features
+Features
 
 - Movement: run, jump (variable height), wall jump, and a dash with a cooldown (one air dash per jump)
 - Coins: collect them, with a live counter in the HUD
@@ -17,7 +15,7 @@ Status: in development. Things will change, and some systems are unfinished (see
 - Pause menu: press Esc to pause, then resume, restart the level, or quit to the menu
 - Parallax backgrounds and animated objects
 
- Controls
+Controls
 
  Movement: `A` / `D` or `←` / `→` 
  Jump: `Space` or `Enter` 
@@ -26,7 +24,7 @@ Status: in development. Things will change, and some systems are unfinished (see
  Open chest: `W` 
  Pause: `Esc` 
 
-## Run it
+Run it
 You can play it on itch. io with the following link: https://grinz-911.itch.io/null-fall
 
 

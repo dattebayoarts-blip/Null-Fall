@@ -4,6 +4,8 @@ Null // Fall
 
 A 2D platformer set in a retro sci-fi industrial complex. You are trying to escape, find out how you got here, and find out what keeps you from leaving.
 
+I made this game because i love gaming, art and coding and who doesn't free stuff.
+
 Status: in development. Things will change, and some systems are unfinished (see the [Plans](#Plans)).
 
 Features

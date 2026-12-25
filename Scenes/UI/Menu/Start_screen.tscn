@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cbb2wobsllyhm" path="res://Assets/UI/Menu Buttons/Large Buttons/Large Buttons/Options Button.png" id="5_y08a5"]
 [ext_resource type="Texture2D" uid="uid://fa1kx5p3xu3p" path="res://Assets/UI/Menu Buttons/Large Buttons/Colored Large Buttons/Quit  col_Button.png" id="6_f4mau"]
 [ext_resource type="Texture2D" uid="uid://eltfad1refux" path="res://Assets/UI/Menu Buttons/Large Buttons/Large Buttons/Quit Button.png" id="7_tpnow"]
+[ext_resource type="AudioStream" uid="uid://cahwgo3e4mxhd" path="res://Assets/Audio/game start.mp3" id="8_upuq8"]
 
 [node name="Start screen" type="Node2D" unique_id=1829163039]
 script = ExtResource("1_3ckcp")
@@ -32,6 +33,9 @@ texture_hover = ExtResource("5_y08a5")
 layout_mode = 2
 texture_normal = ExtResource("6_f4mau")
 texture_hover = ExtResource("7_tpnow")
+
+[node name="game start" type="AudioStreamPlayer2D" parent="." unique_id=1869728795]
+stream = ExtResource("8_upuq8")
 
 [connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="VBoxContainer/Options" to="." method="_on_options_pressed"]

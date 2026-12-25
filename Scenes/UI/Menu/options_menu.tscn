@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dssiie2qd1o4h"]
+
+[node name="Options menu" type="CanvasLayer" unique_id=738397093]
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=11893631]
+offset_right = 40.0
+offset_bottom = 40.0

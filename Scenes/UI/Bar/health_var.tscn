@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bcgfs3sj46war"]
+
+[ext_resource type="Script" uid="uid://dgyjnmsvli8js" path="res://Scripts/system/health_var.gd" id="1_ebdgj"]
+
+[node name="Health var" type="CanvasLayer" unique_id=1233443266]
+script = ExtResource("1_ebdgj")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1143802426]
+offset_right = 4.0
+offset_bottom = 27.0

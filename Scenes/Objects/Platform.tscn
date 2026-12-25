@@ -3,80 +3,83 @@
 [ext_resource type="Texture2D" uid="uid://db0l1sgwwejts" path="res://Assets/Enviorment/4 Animated objects/Platform.png" id="1_3apk8"]
 [ext_resource type="Script" uid="uid://bkofol2d8423x" path="res://Scripts/Objects/platform.gd" id="1_6ws1b"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_3nl8n"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ws1b"]
 atlas = ExtResource("1_3apk8")
-region = Rect2(0, 0, 32, 16)
+region = Rect2(0, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_x8n5u"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_mi3jq"]
 atlas = ExtResource("1_3apk8")
-region = Rect2(32, 0, 32, 16)
+region = Rect2(32, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_wbv6q"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_ks2wq"]
 atlas = ExtResource("1_3apk8")
-region = Rect2(64, 0, 32, 16)
+region = Rect2(64, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_b6yqw"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvi8v"]
 atlas = ExtResource("1_3apk8")
-region = Rect2(96, 0, 32, 16)
+region = Rect2(96, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_sqnm0"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_bq8v2"]
 atlas = ExtResource("1_3apk8")
-region = Rect2(128, 0, 32, 16)
+region = Rect2(128, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_7va2j"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygbyj"]
 atlas = ExtResource("1_3apk8")
-region = Rect2(160, 0, 32, 16)
+region = Rect2(160, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_dsrbr"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_7mgb1"]
 atlas = ExtResource("1_3apk8")
-region = Rect2(192, 0, 32, 16)
+region = Rect2(192, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ekalm"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_rolfs"]
 atlas = ExtResource("1_3apk8")
-region = Rect2(224, 0, 32, 16)
+region = Rect2(224, 0, 32, 32)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_5esho"]
 animations = [{
 "frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_3nl8n")
+"duration": 10.0,
+"texture": SubResource("AtlasTexture_6ws1b")
+}, {
+"duration": 2.5,
+"texture": SubResource("AtlasTexture_mi3jq")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_x8n5u")
+"texture": SubResource("AtlasTexture_ks2wq")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_wbv6q")
+"texture": SubResource("AtlasTexture_uvi8v")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_b6yqw")
+"texture": SubResource("AtlasTexture_bq8v2")
+}, {
+"duration": 10.0,
+"texture": SubResource("AtlasTexture_ygbyj")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_sqnm0")
+"texture": SubResource("AtlasTexture_7mgb1")
 }, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_7va2j")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_dsrbr")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ekalm")
+"duration": 2.5,
+"texture": SubResource("AtlasTexture_rolfs")
 }],
 "loop": 1,
 "name": &"default",
-"speed": 2.0
+"speed": 6.0
 }]
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_6npxk"]
-distance = -8.0
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_6ws1b"]
+a = Vector2(14.666667, 6.666667)
+b = Vector2(-16, 6.666667)
 
 [node name="platform" type="StaticBody2D" unique_id=1791116089]
+scale = Vector2(1.5, 1.5)
 script = ExtResource("1_6ws1b")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1200373092]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_5esho")
+frame_progress = 0.986987
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1015237400]
-position = Vector2(0, -14)
-shape = SubResource("WorldBoundaryShape2D_6npxk")
+position = Vector2(0, -21.333334)
+shape = SubResource("SegmentShape2D_6ws1b")

@@ -2,10 +2,13 @@ extends CharacterBody2D
 signal died
 
 # Death
-const DEATH_SCREEN_SCENE := preload("res://Scenes/UI/death_screen.tscn")
+const DEATH_SCREEN_SCENE := preload("res://Scenes/UI/Menu/death_screen.tscn")
 var death_screen: CanvasLayer
 var is_dead := false
 
+#Health
+@export var max_health = 100
+@onready var current_health: int = max_health
 
 # Movement
 @export var SPEED := 250.0

@@ -535,6 +535,9 @@ distance = -63.595486
 [node name="level 00" type="Node2D" unique_id=1001723732]
 metadata/_edit_horizontal_guides_ = [1057.0]
 
+[node name="platform" parent="." unique_id=1791116089 instance=ExtResource("9_4y83b")]
+position = Vector2(1184, 259)
+
 [node name="Money" parent="." unique_id=222172449 instance=ExtResource("1_5swe1")]
 position = Vector2(206, 237)
 scale = Vector2(1.5, 1.5)
@@ -659,7 +662,3 @@ polygon = PackedVector2Array(3, 1, -36, 136, -29, 751, -3434, 747, -3445, -473, 
 position = Vector2(1929, 210)
 scale = Vector2(2, 2)
 next_level = "uid://dqg1gps7m37hy"
-
-[node name="platform" parent="." unique_id=1791116089 instance=ExtResource("9_4y83b")]
-position = Vector2(1184, 259)
-scale = Vector2(1.5, 1.5)

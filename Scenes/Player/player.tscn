@@ -15,8 +15,9 @@
 [ext_resource type="Texture2D" uid="uid://c3brji4f6ti4a" path="res://Assets/Charecters/protagonist/2 Punk/Punk_attack1.png" id="11_eksi1"]
 [ext_resource type="Texture2D" uid="uid://c7rjq1756oksy" path="res://Assets/Charecters/protagonist/2 Punk/Punk_run_attack.png" id="12_jincj"]
 [ext_resource type="Texture2D" uid="uid://b5f1elys7siiu" path="res://Assets/Enviorment/4 Animated objects/Money.png" id="15_dey5f"]
-[ext_resource type="PackedScene" uid="uid://bwdurf5wp01v3" path="res://Scenes/UI/death_screen.tscn" id="16_r5xpd"]
-[ext_resource type="PackedScene" uid="uid://dakmicofprqmv" path="res://Scenes/UI/Pause_menu.tscn" id="17_ks1b7"]
+[ext_resource type="PackedScene" uid="uid://bwdurf5wp01v3" path="res://Scenes/UI/Menu/death_screen.tscn" id="16_r5xpd"]
+[ext_resource type="PackedScene" uid="uid://dakmicofprqmv" path="res://Scenes/UI/Menu/Pause_menu.tscn" id="17_ks1b7"]
+[ext_resource type="AudioStream" uid="uid://cn8ut6wip0qro" path="res://Assets/Audio/background music.mp3" id="18_hnuln"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_06tpx"]
 atlas = ExtResource("1_oikmp")
@@ -669,9 +670,7 @@ texture_filter = 1
 position = Vector2(1.3750033, 22.124998)
 scale = Vector2(2.3593752, 2.203125)
 sprite_frames = SubResource("SpriteFrames_dlkee")
-animation = &"jump"
-frame = 3
-frame_progress = 1.0
+animation = &"climb"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1918411569]
 texture_filter = 1
@@ -714,3 +713,11 @@ frame_progress = 0.77289474
 [node name="Death Screen" parent="." unique_id=261299810 instance=ExtResource("16_r5xpd")]
 
 [node name="Pause menu" parent="." unique_id=787199288 instance=ExtResource("17_ks1b7")]
+
+[node name="back_ground_music" type="AudioStreamPlayer2D" parent="." unique_id=1037895387]
+position = Vector2(1.3750033, 22.124998)
+scale = Vector2(2.3593752, 2.203125)
+stream = ExtResource("18_hnuln")
+volume_db = -15.705
+pitch_scale = 0.67
+autoplay = true

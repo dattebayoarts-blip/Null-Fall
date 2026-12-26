@@ -48,6 +48,6 @@ Pull requests are open. If you want to change something, please discuss it first
 
 - Environment art: [CraftPix](https://craftpix.net/), used under the [CraftPix license](https://craftpix.net/file-licenses/)
 - Font: [Future Millennium](https://www.dafont.com/futuremillennium.font)
-- Character sprites: (`Assets/Charecters/protagonist`): *TODO: add the author and link*
+- Character sprites: (`Assets/Charecters/protagonist`): [Player sprite was inspired by](https://craftpix.net/freebies/free-3-cyberpunk-characters-pixel-art/)
 - Engine: [Godot](https://godotengine.org/) (MIT)
 - Tools: [GDQuest GDScript formatter](https://github.com/GDQuest) (MIT) and Godot Super Wakatime by BudzioT (MIT)

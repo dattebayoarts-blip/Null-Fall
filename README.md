@@ -3,7 +3,7 @@
 
 A 2D platformer set in a retro sci-fi industrial complex. You are trying to escape, find out how you got here, and find out what keeps you from leaving.
 
-Status: in development. Things will change, and some systems are unfinished (see the [Plans](#Plans)).
+Status: in development. Things will change, and some systems are unfinished (see the [Plans](#Plans:)).
 
 **Features**
 
@@ -25,7 +25,7 @@ Status: in development. Things will change, and some systems are unfinished (see
 
 **Play it**
 
-You can play it on itch. io with the following link: https://grinz-911.itch.io/null-fall
+You can play it on itch. io with the following link: [here it is](https://grinz-911.itch.io/null-fall)
 
 
 **Plans:**

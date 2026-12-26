@@ -2,7 +2,6 @@ extends CanvasLayer
 
 @onready var retry_button: TextureButton = find_child("RetryButton", true, false)
 
-
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS  # so the button works while the game is paused
 	hide()
@@ -21,4 +20,4 @@ func _on_retry_button_pressed() -> void:
 
 
 func _on_quit_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://Scenes/UI/Start_screen.tscn")
+	get_tree().change_scene_to_file("res://Scenes/UI/Menu/Start_screen.tscn")

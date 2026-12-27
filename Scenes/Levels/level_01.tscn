@@ -10,7 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://qwoud5wtl8hp" path="res://Assets/Enviorment/3 Objects/Pointer1.png" id="7_bmcj7"]
 [ext_resource type="Texture2D" uid="uid://dfvils7sxsat1" path="res://Assets/Enviorment/3 Objects/Pointer2.png" id="8_j5tiy"]
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dbq10"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j5tiy"]
 texture = ExtResource("2_ni7lu")
 texture_region_size = Vector2i(32, 32)
 0:0/0 = 0
@@ -520,7 +520,7 @@ texture_region_size = Vector2i(32, 32)
 [sub_resource type="TileSet" id="TileSet_dbq10"]
 tile_size = Vector2i(32, 32)
 physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_dbq10")
+sources/0 = SubResource("TileSetAtlasSource_j5tiy")
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_taws2"]
 normal = Vector2(-3.63443e-09, -1)
@@ -710,7 +710,7 @@ next_level = "uid://c164toxpxv00o"
 [node name="Portal2" parent="." unique_id=971422504 instance=ExtResource("3_ni7lu")]
 position = Vector2(5750, 615)
 scale = Vector2(2, 2)
-next_level = "uid://c164toxpxv00o"
+next_level = "uid://rff28mler1hv"
 
 [node name="ParallaxBackground" parent="." unique_id=756046269 instance=ExtResource("4_wf6s8")]
 offset = Vector2(0, -75)

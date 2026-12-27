@@ -18,6 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://bwdurf5wp01v3" path="res://Scenes/UI/Menu/death_screen.tscn" id="16_r5xpd"]
 [ext_resource type="PackedScene" uid="uid://dakmicofprqmv" path="res://Scenes/UI/Menu/Pause_menu.tscn" id="17_ks1b7"]
 [ext_resource type="AudioStream" uid="uid://cn8ut6wip0qro" path="res://Assets/Audio/background music.mp3" id="18_hnuln"]
+[ext_resource type="AudioStream" uid="uid://b4ewycidqr0ay" path="res://Assets/Audio/collectable.mp3" id="19_aqm4k"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_06tpx"]
 atlas = ExtResource("1_oikmp")
@@ -714,10 +715,11 @@ frame_progress = 0.77289474
 
 [node name="Pause menu" parent="." unique_id=787199288 instance=ExtResource("17_ks1b7")]
 
-[node name="back_ground_music" type="AudioStreamPlayer2D" parent="." unique_id=1037895387]
-position = Vector2(1.3750033, 22.124998)
-scale = Vector2(2.3593752, 2.203125)
+[node name="back_ground_music" type="AudioStreamPlayer" parent="." unique_id=2113234181]
 stream = ExtResource("18_hnuln")
 volume_db = -15.705
 pitch_scale = 0.67
 autoplay = true
+
+[node name="collected music" type="AudioStreamPlayer2D" parent="." unique_id=1210794212]
+stream = ExtResource("19_aqm4k")

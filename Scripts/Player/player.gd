@@ -211,12 +211,13 @@ func kill() -> void:
 func add_point(amount: int = 3) -> void:
 	GameState.money += amount
 	_update_money_label()
+	$"collected music".play()
 
 func _update_money_label() -> void:
 	Money_Lable.text = ": %d" % GameState.money
 	
 # Pause menu
 func _input(event: InputEvent) -> void:
-	if Input.is_action_pressed("Pause"):
+	if event.is_action_pressed("Pause"):
 		get_tree().paused = true
 		get_tree().change_scene_to_file("res://Scenes/UI/Pause menu.tscn")	

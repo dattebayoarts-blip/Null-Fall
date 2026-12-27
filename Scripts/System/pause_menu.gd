@@ -34,7 +34,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	if visible:
 		resume()
 		get_viewport().set_input_as_handled()
-	elif _can_pause:
+	elif _can_pause():
 		pause()
 		get_viewport().set_input_as_handled()
 

@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://cbb2wobsllyhm" path="res://Assets/UI/Menu Buttons/Large Buttons/Large Buttons/Options Button.png" id="5_y08a5"]
 [ext_resource type="Texture2D" uid="uid://fa1kx5p3xu3p" path="res://Assets/UI/Menu Buttons/Large Buttons/Colored Large Buttons/Quit  col_Button.png" id="6_f4mau"]
 [ext_resource type="Texture2D" uid="uid://eltfad1refux" path="res://Assets/UI/Menu Buttons/Large Buttons/Large Buttons/Quit Button.png" id="7_tpnow"]
+[ext_resource type="AudioStream" uid="uid://cahwgo3e4mxhd" path="res://Assets/Audio/game start.mp3" id="8_upuq8"]
 [ext_resource type="AudioStream" uid="uid://2oylpsvk77ii" path="res://Assets/Audio/hover sound.mp3" id="10_x5vgv"]
 
 [node name="Start screen" type="CanvasLayer" unique_id=686513290]
@@ -47,6 +48,9 @@ transform = Transform2D(2, 0, 0, 2, 0, 0)
 
 [node name="hover sound" type="AudioStreamPlayer" parent="." unique_id=1146331556]
 stream = ExtResource("10_x5vgv")
+
+[node name="game_start" type="AudioStreamPlayer" parent="." unique_id=1589974413]
+stream = ExtResource("8_upuq8")
 
 [connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="VBoxContainer/Options" to="." method="_on_options_pressed"]

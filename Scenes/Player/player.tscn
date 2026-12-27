@@ -19,6 +19,8 @@
 [ext_resource type="PackedScene" uid="uid://dakmicofprqmv" path="res://Scenes/UI/Menu/Pause_menu.tscn" id="17_ks1b7"]
 [ext_resource type="AudioStream" uid="uid://cn8ut6wip0qro" path="res://Assets/Audio/background music.mp3" id="18_hnuln"]
 [ext_resource type="AudioStream" uid="uid://b4ewycidqr0ay" path="res://Assets/Audio/collectable.mp3" id="19_aqm4k"]
+[ext_resource type="AudioStream" uid="uid://dgfec2yqbxpqe" path="res://Assets/Audio/running.mp3" id="20_h8ma5"]
+[ext_resource type="AudioStream" uid="uid://b5nfvsyoly3ki" path="res://Assets/Audio/jump.mp3" id="21_eksi1"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_06tpx"]
 atlas = ExtResource("1_oikmp")
@@ -723,3 +725,10 @@ autoplay = true
 
 [node name="collected music" type="AudioStreamPlayer2D" parent="." unique_id=1210794212]
 stream = ExtResource("19_aqm4k")
+
+[node name="Running sound" type="AudioStreamPlayer2D" parent="." unique_id=1762164218]
+stream = ExtResource("20_h8ma5")
+volume_db = 12.0
+
+[node name="Jump sound" type="AudioStreamPlayer2D" parent="." unique_id=735913907]
+stream = ExtResource("21_eksi1")

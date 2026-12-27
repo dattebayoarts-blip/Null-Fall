@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://cpdljbjufx2fq" path="res://Scenes/Objects/portal.tscn" id="7_hoeve"]
 [ext_resource type="PackedScene" uid="uid://d3iul8fkh0jba" path="res://Scenes/Objects/Chest.tscn" id="8_mwpmy"]
 [ext_resource type="PackedScene" uid="uid://ci5oxxvqjlyaq" path="res://Scenes/Objects/platform.tscn" id="9_4y83b"]
+[ext_resource type="PackedScene" uid="uid://bwywhutcm4pgd" path="res://Scenes/UI/keyboard_hud.tscn" id="10_u1u8n"]
 
 [sub_resource type="Curve" id="Curve_s3wn1"]
 _data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.5, 1), -0.023021324, -0.023021324, 0, 0, Vector2(0.50001, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.5), -3.0826576, -3.0826576, 0, 0]
@@ -703,3 +704,5 @@ polygon = PackedVector2Array(3, 1, -36, 136, -29, 751, -3434, 747, -3445, -473, 
 position = Vector2(1929, 210)
 scale = Vector2(2, 2)
 next_level = "uid://dqg1gps7m37hy"
+
+[node name="keyboard hud" parent="." unique_id=289381119 instance=ExtResource("10_u1u8n")]

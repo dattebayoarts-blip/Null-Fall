@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bwywhutcm4pgd"]
+
+[ext_resource type="Script" uid="uid://473aafms8yne" path="res://keyboard_hud.gd" id="1_xef0k"]
+
+[node name="keyboard hud" type="CanvasLayer" unique_id=289381119]
+
+[node name="Control" type="Control" parent="." unique_id=1424938162]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xef0k")

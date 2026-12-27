@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bxweqpjgqwvjr"
+path="res://.godot/imported/chest sound.mp3-978cdb4ea7d88281b246b0996c58e37b.mp3str"
+
+[deps]
+
+source_file="res://Assets/Audio/chest sound.mp3"
+dest_files=["res://.godot/imported/chest sound.mp3-978cdb4ea7d88281b246b0996c58e37b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

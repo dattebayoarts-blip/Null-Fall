@@ -21,6 +21,7 @@
 [ext_resource type="AudioStream" uid="uid://b4ewycidqr0ay" path="res://Assets/Audio/collectable.mp3" id="19_aqm4k"]
 [ext_resource type="AudioStream" uid="uid://dgfec2yqbxpqe" path="res://Assets/Audio/running.mp3" id="20_h8ma5"]
 [ext_resource type="AudioStream" uid="uid://b5nfvsyoly3ki" path="res://Assets/Audio/jump.mp3" id="21_eksi1"]
+[ext_resource type="AudioStream" uid="uid://bit2fgi4iuswn" path="res://Assets/Audio/dash sound.mp3" id="22_eksi1"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_06tpx"]
 atlas = ExtResource("1_oikmp")
@@ -696,19 +697,20 @@ shape = SubResource("RectangleShape2D_dbq10")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1721008179]
 
 [node name="Label" type="Label" parent="CanvasLayer" unique_id=1368665581]
-offset_left = 42.0
-offset_top = -16.0
-offset_right = 116.0
-offset_bottom = 53.0
+offset_left = 1236.0
+offset_top = -3.0
+offset_right = 1310.0
+offset_bottom = 66.0
 size_flags_horizontal = 0
 size_flags_vertical = 8
 theme_override_colors/font_color = Color(0.080265336, 0.10164485, 0.12631154, 1)
 theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
 vertical_alignment = 2
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CanvasLayer/Label" unique_id=303453324]
 texture_filter = 1
-position = Vector2(-13, 54.000004)
+position = Vector2(22, 51.000004)
 scale = Vector2(1.4166666, 1.5416666)
 sprite_frames = SubResource("SpriteFrames_r5xpd")
 frame_progress = 0.77289474
@@ -732,3 +734,6 @@ volume_db = 12.0
 
 [node name="Jump sound" type="AudioStreamPlayer2D" parent="." unique_id=735913907]
 stream = ExtResource("21_eksi1")
+
+[node name="Dash sound" type="AudioStreamPlayer2D" parent="." unique_id=876223949]
+stream = ExtResource("22_eksi1")

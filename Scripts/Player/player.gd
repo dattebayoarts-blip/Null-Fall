@@ -50,6 +50,7 @@ var dash_direction := 1.0
 var dash_timer := 0.0
 var dash_elapsed := 0.0
 var air_dash_used := false
+var _was_running := false  
 
 # Nodes
 @onready var animation: AnimatedSprite2D = $"Player animation"
@@ -57,11 +58,11 @@ var air_dash_used := false
 @onready var running_sound: AudioStreamPlayer2D = $"Running sound"
 @onready var jump_sound: AudioStreamPlayer2D = $"Jump sound"
 @onready var collect_sound: AudioStreamPlayer2D = $"collected music"
-
-var _was_running := false   
+@onready var dash_sound: AudioStreamPlayer2D = $"Dash sound" 
 
 
 func _ready() -> void:
+	$CanvasLayer/Label/AnimatedSprite2D.play("default")
 	add_to_group("player")
 	death_screen = _find_death_screen()
 	_play(anim_idle)
@@ -122,10 +123,10 @@ func kill() -> void:
 # Finds the death screen
 func _find_death_screen() -> CanvasLayer:
 	
-	for child in get_children():
+	for i in get_children():
 		
-		if child is CanvasLayer and child.has_method("show_screen"):
-			return child
+		if i is CanvasLayer and i.has_method("show_screen"):
+			return i
 	
 	var screen: CanvasLayer = DEATH_SCREEN_SCENE.instantiate()
 	add_child(screen)
@@ -153,7 +154,10 @@ func _dash_input(direction: float) -> void:
 	dash_start_x = position.x
 	dash_elapsed = 0.0
 	dash_timer = dash_cooldown
-
+	
+	# Dash Sound
+	dash_sound.play()
+	
 	# Dash the way you're facing.
 	if direction != 0.0:
 		dash_direction = signf(direction)

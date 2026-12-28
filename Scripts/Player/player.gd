@@ -57,9 +57,8 @@ var _was_running := false
 @onready var money_label: Label = $CanvasLayer/Label
 @onready var running_sound: AudioStreamPlayer2D = $"Running sound"
 @onready var jump_sound: AudioStreamPlayer2D = $"Jump sound"
-@onready var collect_sound: AudioStreamPlayer2D = $"collected music"
 @onready var dash_sound: AudioStreamPlayer2D = $"Dash sound" 
-
+@onready var collected_music: AudioStreamPlayer2D = $"collected music"
 
 func _ready() -> void:
 	$CanvasLayer/Label/AnimatedSprite2D.play("default")
@@ -268,7 +267,7 @@ func _play(anim_name: String) -> void:
 func add_point(amount: int = 3) -> void:
 	GameState.money += amount
 	_update_money_label()
-	collect_sound.play()
+	collected_music.play()
 
 
 func _update_money_label() -> void:

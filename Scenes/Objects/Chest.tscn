@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bk833sqwul08x" path="res://Scripts/Objects/chest.gd" id="1_3qlbx"]
 [ext_resource type="Texture2D" uid="uid://dyqh4equl4uc4" path="res://Assets/Enviorment/4 Animated objects/Chest.png" id="1_wug8n"]
+[ext_resource type="AudioStream" uid="uid://bxweqpjgqwvjr" path="res://Assets/Audio/chest sound.mp3" id="3_v1m43"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3qlbx"]
 atlas = ExtResource("1_wug8n")
@@ -93,3 +94,8 @@ scale = Vector2(1.5, 1.5)
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 text = "Press \"W\" to open"
 horizontal_alignment = 1
+
+[node name="open sound" type="AudioStreamPlayer2D" parent="." unique_id=1471820864]
+stream = ExtResource("3_v1m43")
+volume_db = 6.0
+pitch_scale = 0.79

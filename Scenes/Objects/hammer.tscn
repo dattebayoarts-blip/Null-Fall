@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://du7e7vt8f6vll"]
 
+[ext_resource type="Script" uid="uid://dc87ega2rpy77" path="res://Scripts/Objects/hammer.gd" id="1_f5h43"]
 [ext_resource type="Texture2D" uid="uid://dhxvoyb7bovb8" path="res://Assets/Enviorment/4 Animated objects/Hammer.png" id="1_mobhi"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_f5h43"]
@@ -61,15 +62,27 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_c8bjm")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"default",
-"speed": 6.0
+"speed": 1.0
 }]
 
 [node name="Hammer" type="StaticBody2D" unique_id=2006724843]
+script = ExtResource("1_f5h43")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=513626987]
 sprite_frames = SubResource("SpriteFrames_dlkee")
-frame_progress = 0.45884988
+frame = 3
+frame_progress = 0.9178365
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1758285673]
+polygon = PackedVector2Array(-16, 0, 16, 0, 16, -10, 15, -10, 15, -12, 16, -12, 16, -20, 15, -20, 15, -21, 14, -21, 14, -22, 9, -22, 9, -32, -9, -32, -9, -22, -14, -22, -14, -21, -15, -21, -15, -20, -16, -20, -16, -12, -15, -12, -15, -10, -16, -10)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="." unique_id=1020942636]
+polygon = PackedVector2Array(-16, 22, 16, 22, 16, -3, 15, -3, 15, -4, 14, -4, 14, -5, 9, -5, 9, -32, -9, -32, -9, -5, -14, -5, -14, -4, -15, -4, -15, -3, -16, -3)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="." unique_id=1572201607]
+polygon = PackedVector2Array(-16, 32, 16, 32, 16, 14, 15, 14, 15, 13, 14, 13, 14, 12, 9, 12, 9, -32, -9, -32, -9, 12, -14, 12, -14, 13, -15, 13, -15, 14, -16, 14)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="." unique_id=509940475]
+polygon = PackedVector2Array(-16, 32, 16, 32, 16, 14, 15, 14, 15, 13, 14, 13, 14, 12, 9, 12, 9, -32, -9, -32, -9, 12, -14, 12, -14, 13, -15, 13, -15, 14, -16, 14)

@@ -694,9 +694,9 @@ texture_filter = 1
 position = Vector2(6, 37)
 shape = SubResource("RectangleShape2D_dbq10")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1721008179]
+[node name="Money lable" type="CanvasLayer" parent="." unique_id=1721008179]
 
-[node name="Label" type="Label" parent="CanvasLayer" unique_id=1368665581]
+[node name="Label" type="Label" parent="Money lable" unique_id=1368665581]
 offset_left = 1236.0
 offset_top = -3.0
 offset_right = 1310.0
@@ -708,9 +708,9 @@ theme_override_font_sizes/font_size = 30
 horizontal_alignment = 1
 vertical_alignment = 2
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CanvasLayer/Label" unique_id=303453324]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Money lable" unique_id=303453324]
 texture_filter = 1
-position = Vector2(22, 51.000004)
+position = Vector2(1258, 48.000004)
 scale = Vector2(1.4166666, 1.5416666)
 sprite_frames = SubResource("SpriteFrames_r5xpd")
 frame_progress = 0.77289474

@@ -5,6 +5,7 @@ extends Area2D
 
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var hint: Label = $instruction
+@onready var open_sound: AudioStreamPlayer2D = $"open sound"
 
 var player_near: Node2D = null
 var opened := false
@@ -28,6 +29,7 @@ func _on_body_exited(body: Node2D) -> void:
 
 func _process(_delta: float) -> void:
 	if player_near and not opened and Input.is_action_just_pressed("Open chest"):
+		open_sound.play()
 		open_chest()
 
 func open_chest() -> void:

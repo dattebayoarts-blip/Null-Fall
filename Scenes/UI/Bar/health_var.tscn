@@ -2,28 +2,47 @@
 
 [ext_resource type="Script" uid="uid://dgyjnmsvli8js" path="res://Scripts/System/health_var.gd" id="1_ebdgj"]
 
-[sub_resource type="Theme" id="Theme_dlkee"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hi4da"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8es5i"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_13ppd"]
+bg_color = Color(0.4394012, 0.20133165, 0.82115996, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4f0h1"]
-bg_color = Color(0.24091616, 0.077810176, 0.38710427, 1)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bvgkb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s1fi0"]
+bg_color = Color(1, 1, 1, 1)
+expand_margin_left = 1.0
+expand_margin_top = 1.0
+expand_margin_right = 1.0
+expand_margin_bottom = 1.0
+shadow_color = Color(0, 0, 0, 0.27450982)
+shadow_offset = Vector2(0, 1)
 
 [node name="Health bar" type="ProgressBar" unique_id=1500790008]
+z_index = 1
 offset_right = 48.0
 offset_bottom = 4.0
-max_value = 60.0
+theme_override_styles/background = SubResource("StyleBoxEmpty_hi4da")
+theme_override_styles/fill = SubResource("StyleBoxFlat_13ppd")
+value = 50.0
 show_percentage = false
 script = ExtResource("1_ebdgj")
 
 [node name="damage" type="ProgressBar" parent="." unique_id=1143802426]
-layout_mode = 0
-offset_right = 4.0
-offset_bottom = 27.0
-theme = SubResource("Theme_dlkee")
-theme_override_styles/background = SubResource("StyleBoxEmpty_8es5i")
-theme_override_styles/fill = SubResource("StyleBoxFlat_4f0h1")
-value = 20.0
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/background = SubResource("StyleBoxEmpty_bvgkb")
+theme_override_styles/fill = SubResource("StyleBoxFlat_s1fi0")
+value = 80.0
 show_percentage = false
 
 [node name="Timer" type="Timer" parent="." unique_id=1120619979]
+wait_time = 0.5
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

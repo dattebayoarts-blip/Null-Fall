@@ -10,7 +10,11 @@ var is_dead := false
 
 # Health 
 @export var max_health := 100
-@onready var current_health: int = max_health
+var current_health := 0
+const HURT_COOLDOWN := 1.0
+var _hurt_timer :=0
+@onready var health_bar: ProgressBar = $HealthBar
+
 
 # Movement
 @export_group("Movement")
@@ -54,16 +58,18 @@ var _was_running := false
 
 # Nodes
 @onready var animation: AnimatedSprite2D = $"Player animation"
-@onready var money_label: Label = $CanvasLayer/Label
+@onready var money_label: Label = $"Money lable/Label"
 @onready var running_sound: AudioStreamPlayer2D = $"Running sound"
 @onready var jump_sound: AudioStreamPlayer2D = $"Jump sound"
 @onready var dash_sound: AudioStreamPlayer2D = $"Dash sound" 
 @onready var collected_music: AudioStreamPlayer2D = $"collected music"
 
 func _ready() -> void:
-	$CanvasLayer/Label/AnimatedSprite2D.play("default")
+	$"Money lable/AnimatedSprite2D".play("default")
 	add_to_group("player")
 	death_screen = _find_death_screen()
+	current_health = max_health
+	health_bar.init_health(max_health)
 	_play(anim_idle)
 	_update_money_label()
 	GameState.start_level()
@@ -100,8 +106,18 @@ func _physics_process(delta: float) -> void:
 	_update_animation(direction)
 
 
-# Death
+# Damage
+func hurt(amount: int, _from_x: float) -> void:
+	if is_dead or _hurt_timer > 0.0:
+		return
+	_hurt_timer = HURT_COOLDOWN
+	current_health = maxi(current_health - amount, 0)
+	health_bar.health = current_health
+	if current_health <= 0:
+		kill()
 
+
+# Death
 func kill() -> void:
 	
 	if is_dead:

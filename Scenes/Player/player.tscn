@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cxxf8bmuq82jx" path="res://Scripts/Player/player.gd" id="1_06tpx"]
 [ext_resource type="Texture2D" uid="uid://budaid4ql32u2" path="res://Assets/Charecters/protagonist/2 Punk/Punk_idle.png" id="1_oikmp"]
 [ext_resource type="Texture2D" uid="uid://bb5hic1tja2kb" path="res://Assets/Charecters/protagonist/2 Punk/Punk_run.png" id="2_06tpx"]
+[ext_resource type="PackedScene" uid="uid://bcgfs3sj46war" path="res://Scenes/UI/Bar/health_var.tscn" id="2_jincj"]
 [ext_resource type="Texture2D" uid="uid://sl22x7nwb5ij" path="res://Assets/Charecters/protagonist/2 Punk/Punk_climb.png" id="3_7g0yx"]
 [ext_resource type="Texture2D" uid="uid://b0kqplw5m6a1m" path="res://Assets/Charecters/protagonist/2 Punk/Punk_death.png" id="4_dey5f"]
 [ext_resource type="Texture2D" uid="uid://coknqvf306fa6" path="res://Assets/Charecters/protagonist/2 Punk/Punk_doublejump.png" id="5_r5xpd"]
@@ -668,6 +669,13 @@ collision_mask = 5
 script = ExtResource("1_06tpx")
 acceleration = 0.25
 deceleration = 0.5
+
+[node name="HealthBar" parent="." unique_id=1500790008 instance=ExtResource("2_jincj")]
+offset_left = 450.0
+offset_top = -400.0
+offset_right = 498.0
+offset_bottom = -396.0
+scale = Vector2(4, 4)
 
 [node name="Player animation" type="AnimatedSprite2D" parent="." unique_id=1216883626]
 texture_filter = 1

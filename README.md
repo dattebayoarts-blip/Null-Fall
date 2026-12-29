@@ -5,6 +5,13 @@ A 2D platformer set in a retro sci-fi industrial complex. You are trying to esca
 
 Status: in development. Things will change, and some systems are unfinished (see the [Plans](#Plans:)).
 
+<img width="1918" height="1047" alt="image" src="https://github.com/user-attachments/assets/42405969-d249-44c3-be88-4d4bc85d9284" />
+<img width="1918" height="1047" alt="image" src="https://github.com/user-attachments/assets/7a69cd3c-5064-4345-b020-0a0ed2f0e5b5" />
+<img width="1918" height="1055" alt="image" src="https://github.com/user-attachments/assets/5d813aeb-330a-40a5-8f2a-33d8949d9dd3" />
+
+
+
+
 **Features**
 
 - Movement: run, jump (variable height), wall jump, and a dash with a cooldown (one air dash per jump)

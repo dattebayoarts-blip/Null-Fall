@@ -671,18 +671,18 @@ acceleration = 0.25
 deceleration = 0.5
 
 [node name="HealthBar" parent="." unique_id=1500790008 instance=ExtResource("2_jincj")]
-offset_left = 450.0
-offset_top = -400.0
-offset_right = 498.0
-offset_bottom = -396.0
-scale = Vector2(4, 4)
+offset_left = -20.0
+offset_top = -10.0
+offset_right = 28.0
+offset_bottom = -6.0
 
 [node name="Player animation" type="AnimatedSprite2D" parent="." unique_id=1216883626]
 texture_filter = 1
 position = Vector2(1.3750033, 22.124998)
 scale = Vector2(2.3593752, 2.203125)
 sprite_frames = SubResource("SpriteFrames_dlkee")
-animation = &"climb"
+animation = &"Idle"
+frame_progress = 0.3969389
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1918411569]
 texture_filter = 1
@@ -705,10 +705,10 @@ shape = SubResource("RectangleShape2D_dbq10")
 [node name="Money lable" type="CanvasLayer" parent="." unique_id=1721008179]
 
 [node name="Label" type="Label" parent="Money lable" unique_id=1368665581]
-offset_left = 1236.0
-offset_top = -3.0
-offset_right = 1310.0
-offset_bottom = 66.0
+offset_left = 1220.0
+offset_top = -21.0
+offset_right = 1294.0
+offset_bottom = 48.0
 size_flags_horizontal = 0
 size_flags_vertical = 8
 theme_override_colors/font_color = Color(0.080265336, 0.10164485, 0.12631154, 1)
@@ -718,7 +718,7 @@ vertical_alignment = 2
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Money lable" unique_id=303453324]
 texture_filter = 1
-position = Vector2(1258, 48.000004)
+position = Vector2(1218, 30.000002)
 scale = Vector2(1.4166666, 1.5416666)
 sprite_frames = SubResource("SpriteFrames_r5xpd")
 frame_progress = 0.77289474

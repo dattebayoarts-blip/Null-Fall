@@ -8,6 +8,12 @@ const DEATH_SCREEN_SCENE := preload("res://Scenes/UI/Menu/death_screen.tscn")
 var death_screen: CanvasLayer
 var is_dead := false
 
+# Damage
+@export var safe_fall_height := 250.0
+@export var fall_damage_step := 25.0
+var _falling := false
+var _fall_start_y := 0.0
+
 # Health 
 @export var max_health := 100
 var current_health := 0
@@ -101,13 +107,14 @@ func _physics_process(delta: float) -> void:
 		_apply_gravity(delta)
 		_handle_jump()
 		_handle_horizontal_movement(direction)
-
+	
+	var  was_on_floor:= is_on_floor()
 	move_and_slide()
 	_update_animation(direction)
 
 
 # Damage
-func hurt(amount: int, _from_x: float) -> void:
+func hurt(amount: int, _from: float) -> void:
 	if is_dead or _hurt_timer > 0.0:
 		return
 	_hurt_timer = HURT_COOLDOWN
@@ -116,6 +123,18 @@ func hurt(amount: int, _from_x: float) -> void:
 	if current_health <= 0:
 		kill()
 
+# Fall Damage
+func _check_landing(_was_on_floor: bool) -> void:
+	if not is_on_floor() and velocity.y > 0.0 and not _falling:
+		_falling = true
+		_fall_start_y = global_position.y
+	elif is_on_floor() and _falling:
+		_falling = false
+		var height := global_position.y - _fall_start_y
+		if height > safe_fall_height:
+			var damage := ceili((height - safe_fall_height) / fall_damage_step)
+			
+			hurt(damage, global_position.x)
 
 # Death
 func kill() -> void:
@@ -135,13 +154,13 @@ func kill() -> void:
 		death_screen.show_screen()
 
 
-# Finds the death screen
+# Death screen Finder
 func _find_death_screen() -> CanvasLayer:
 	
-	for i in get_children():
+	for child in get_children():
 		
-		if i is CanvasLayer and i.has_method("show_screen"):
-			return i
+		if child is CanvasLayer and child.has_method("show_screen"):
+			return child
 	
 	var screen: CanvasLayer = DEATH_SCREEN_SCENE.instantiate()
 	add_child(screen)

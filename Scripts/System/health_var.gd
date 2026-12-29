@@ -10,10 +10,6 @@ func _set_health(new_health):
 	health = min(max_value, new_health)
 	value = health
 	
-	if health <= 0:
-		pass # add kill function
-		
-	
 	if health < pre_health:
 		timer.start()
 	else:

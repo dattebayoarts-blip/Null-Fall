@@ -10,15 +10,15 @@ var is_dead := false
 
 # Damage
 @export var safe_fall_height := 250.0
-@export var fall_damage_step := 25.0
+@export var fall_damage_step := 50.0
 var _falling := false
 var _fall_start_y := 0.0
 
 # Health 
 @export var max_health := 100
 var current_health := 0
-const HURT_COOLDOWN := 1.0
-var _hurt_timer :=0
+const HURT_COOLDOWN := 1
+var _hurt_timer := 0
 @onready var health_bar: ProgressBar = $HealthBar
 
 
@@ -49,7 +49,7 @@ var _hurt_timer :=0
 @export var anim_run := "Runing"
 @export var anim_jump := "jump"
 @export var anim_wall_jump := "Walljump"
-@export var anim_dash := "dash"        # falls back to idle if missing
+@export var anim_dash := "dash"       
 @export var anim_death := "death"
 
 # Runtime state
@@ -85,6 +85,9 @@ func _physics_process(delta: float) -> void:
 	# A dead player does nothing until the death screen takes over.
 	if is_dead:
 		return
+	
+	if _hurt_timer 	> 0.0:
+		_hurt_timer = delta
 
 	if global_position.y >= fall_limit:
 		kill()
@@ -109,6 +112,7 @@ func _physics_process(delta: float) -> void:
 		_handle_horizontal_movement(direction)
 	
 	var  was_on_floor:= is_on_floor()
+	_check_landing(was_on_floor)
 	move_and_slide()
 	_update_animation(direction)
 
@@ -138,6 +142,11 @@ func _check_landing(_was_on_floor: bool) -> void:
 
 # Death
 func kill() -> void:
+	
+	_play("death")
+	await animation.animation_finished
+	animation.stop
+	
 	
 	if is_dead:
 		return

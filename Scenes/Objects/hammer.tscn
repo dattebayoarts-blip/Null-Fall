@@ -62,10 +62,13 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_c8bjm")
 }],
-"loop": 0,
+"loop": 1,
 "name": &"default",
-"speed": 1.0
+"speed": 8.0
 }]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l5sgv"]
+size = Vector2(20, 36)
 
 [node name="Hammer" type="StaticBody2D" unique_id=2006724843]
 script = ExtResource("1_f5h43")
@@ -75,14 +78,10 @@ sprite_frames = SubResource("SpriteFrames_dlkee")
 frame = 3
 frame_progress = 0.9178365
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1758285673]
-polygon = PackedVector2Array(-16, 0, 16, 0, 16, -10, 15, -10, 15, -12, 16, -12, 16, -20, 15, -20, 15, -21, 14, -21, 14, -22, 9, -22, 9, -32, -9, -32, -9, -22, -14, -22, -14, -21, -15, -21, -15, -20, -16, -20, -16, -12, -15, -12, -15, -10, -16, -10)
+[node name="Hurtbox" type="Area2D" parent="." unique_id=521064012]
 
-[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="." unique_id=1020942636]
-polygon = PackedVector2Array(-16, 22, 16, 22, 16, -3, 15, -3, 15, -4, 14, -4, 14, -5, 9, -5, 9, -32, -9, -32, -9, -5, -14, -5, -14, -4, -15, -4, -15, -3, -16, -3)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=1308756379]
 
-[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="." unique_id=1572201607]
-polygon = PackedVector2Array(-16, 32, 16, 32, 16, 14, 15, 14, 15, 13, 14, 13, 14, 12, 9, 12, 9, -32, -9, -32, -9, 12, -14, 12, -14, 13, -15, 13, -15, 14, -16, 14)
-
-[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="." unique_id=509940475]
-polygon = PackedVector2Array(-16, 32, 16, 32, 16, 14, 15, 14, 15, 13, 14, 13, 14, 12, 9, 12, 9, -32, -9, -32, -9, 12, -14, 12, -14, 13, -15, 13, -15, 14, -16, 14)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2110870155]
+position = Vector2(0, -15)
+shape = SubResource("RectangleShape2D_l5sgv")

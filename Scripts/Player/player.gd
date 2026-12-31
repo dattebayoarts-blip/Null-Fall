@@ -87,7 +87,7 @@ func _physics_process(delta: float) -> void:
 		return
 	
 	if _hurt_timer 	> 0.0:
-		_hurt_timer = delta
+		_hurt_timer -= delta
 
 	if global_position.y >= fall_limit:
 		kill()
@@ -124,6 +124,7 @@ func hurt(amount: int, _from: float) -> void:
 	_hurt_timer = HURT_COOLDOWN
 	current_health = maxi(current_health - amount, 0)
 	health_bar.health = current_health
+	animation.play("hurt")
 	if current_health <= 0:
 		kill()
 

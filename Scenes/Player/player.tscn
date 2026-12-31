@@ -192,6 +192,30 @@ region = Rect2(192, 0, 24, 48)
 atlas = ExtResource("4_dey5f")
 region = Rect2(240, 0, 24, 48)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_hdl7r"]
+atlas = ExtResource("4_dey5f")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mw4px"]
+atlas = ExtResource("4_dey5f")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8rr78"]
+atlas = ExtResource("4_dey5f")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cvvwm"]
+atlas = ExtResource("4_dey5f")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnhd0"]
+atlas = ExtResource("4_dey5f")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awspn"]
+atlas = ExtResource("4_dey5f")
+region = Rect2(240, 0, 48, 48)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_qflxp"]
 atlas = ExtResource("6_ks1b7")
 region = Rect2(0, 0, 24, 48)
@@ -478,6 +502,24 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_j6uq4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hdl7r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mw4px")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8rr78")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cvvwm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnhd0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awspn")
 }],
 "loop": 0,
 "name": &"death",
@@ -681,8 +723,7 @@ texture_filter = 1
 position = Vector2(1.3750033, 22.124998)
 scale = Vector2(2.3593752, 2.203125)
 sprite_frames = SubResource("SpriteFrames_dlkee")
-animation = &"Idle"
-frame_progress = 0.11338999
+animation = &"death"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1918411569]
 texture_filter = 1

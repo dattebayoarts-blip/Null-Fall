@@ -26,7 +26,7 @@ func _ready() -> void:
 func _update_hurtbox() -> void:
 	var f := animation.frame
 	var top : float = HEAD[f][0]
-	var h : float = HEAD[f][1]
+	var h : float = HEAD[f][1] - top
 	(collision_shape.shape as RectangleShape2D).size = Vector2(HEAD_W, h)
 	collision_shape.position  = TOP_LEFT + Vector2(HEAD_X + HEAD_W * 0.5, top + h * 0.5)
 	collision_shape.set_deferred("disabled" , not HURT_FRAME.has(f))
@@ -40,3 +40,4 @@ func _physics_process(_delta: float) -> void:
 	for body in hurtbox.get_overlapping_bodies():
 		if body.has_method("hurt"):
 			body.hurt(HIT_DAMAGE, global_position.x)
+			

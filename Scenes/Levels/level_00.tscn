@@ -705,5 +705,6 @@ next_level = "uid://dqg1gps7m37hy"
 [node name="keyboard hud" parent="." unique_id=289381119 instance=ExtResource("10_u1u8n")]
 
 [node name="Hammer" parent="." unique_id=2006724843 instance=ExtResource("10_rvjhj")]
-position = Vector2(-293, 162)
-scale = Vector2(3, 3)
+position = Vector2(1215, 585)
+rotation = 1.5707964
+scale = Vector2(2, 2)

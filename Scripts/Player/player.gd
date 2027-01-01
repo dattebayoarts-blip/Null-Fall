@@ -14,6 +14,10 @@ var is_dead := false
 var _falling := false
 var _fall_start_y := 0.0
 
+# Knockback
+var _knockback_timer := 0.0
+
+
 # Health 
 @export var max_health := 100
 var current_health := 0
@@ -109,7 +113,11 @@ func _physics_process(delta: float) -> void:
 	else:
 		_apply_gravity(delta)
 		_handle_jump()
-		_handle_horizontal_movement(direction)
+		
+		if _knockback_timer > 0.0:
+			_knockback_timer -= delta
+		else:
+			_handle_horizontal_movement(direction)
 	
 	var  was_on_floor:= is_on_floor()
 	_check_landing(was_on_floor)
@@ -121,33 +129,41 @@ func _physics_process(delta: float) -> void:
 func hurt(amount: int, _from: float) -> void:
 	if is_dead or _hurt_timer > 0.0:
 		return
+	
 	_hurt_timer = HURT_COOLDOWN
 	current_health = maxi(current_health - amount, 0)
 	health_bar.health = current_health
 	animation.play("hurt")
+	
 	if current_health <= 0:
 		kill()
+		return
+		
+	if not is_dead:
+		_knockback_timer = 0.2
+		is_dashing = false
+		var push := -1.0 if global_position.x < _from else 1.0
+		velocity = Vector2(push * 300.0, -200.0)
+		
 
 # Fall Damage
 func _check_landing(_was_on_floor: bool) -> void:
+	
 	if not is_on_floor() and velocity.y > 0.0 and not _falling:
 		_falling = true
 		_fall_start_y = global_position.y
+	
 	elif is_on_floor() and _falling:
 		_falling = false
 		var height := global_position.y - _fall_start_y
+		
 		if height > safe_fall_height:
 			var damage := ceili((height - safe_fall_height) / fall_damage_step)
-			
 			hurt(damage, global_position.x)
-
+	
+	
 # Death
 func kill() -> void:
-	
-	_play("death")
-	await animation.animation_finished
-	animation.stop
-	
 	
 	if is_dead:
 		return

@@ -4,7 +4,7 @@ signal died
 
 # Death
 const DEATH_SCREEN_SCENE := preload("res://Scenes/UI/Menu/death_screen.tscn")
-@export var fall_limit := 800.0        # below this Y the player dies
+@export var fall_limit := 1750
 var death_screen: CanvasLayer
 var is_dead := false
 

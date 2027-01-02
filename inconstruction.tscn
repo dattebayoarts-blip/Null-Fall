@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dsiki3g0h0tkb"]
+
+[node name="TextEdit" type="TextEdit" unique_id=1677546060]
+offset_right = 1302.0
+offset_bottom = 723.0
+theme_override_font_sizes/font_size = 64
+text = "IN construction"

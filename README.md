@@ -65,3 +65,7 @@ Pull requests are welcome. Before submitting a change, please open an issue to d
 - **Character sprites:** Inspired by the character artwork in [Free 3 Cyberpunk Characters Pixel Art](https://craftpix.net/freebies/free-3-cyberpunk-characters-pixel-art/)
 - **Engine:** [Godot Engine](https://godotengine.org/) — MIT License
 - **Tools:** [GDQuest GDScript Formatter](https://github.com/GDQuest) and Godot Super Wakatime by BudzioT
+
+## AI Declaration:
+
+In this project, AI was used as a source of information and as a helper in debugging and fixing some minor issues. In no other way was AI used in this project. 

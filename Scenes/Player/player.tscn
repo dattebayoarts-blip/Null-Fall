@@ -718,7 +718,7 @@ offset_top = -10.0
 offset_right = 28.0
 offset_bottom = -6.0
 
-[node name="Player animation" type="AnimatedSprite2D" parent="." unique_id=1216883626]
+[node name="Player animation" type="AnimatedSprite2D" parent="." unique_id=1216883626 groups=["player"]]
 texture_filter = 1
 position = Vector2(1.3750033, 22.124998)
 scale = Vector2(2.3593752, 2.203125)

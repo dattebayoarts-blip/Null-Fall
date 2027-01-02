@@ -81,6 +81,7 @@ frame_progress = 0.9178365
 [node name="Hurtbox" type="Area2D" parent="." unique_id=521064012]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox" unique_id=1308756379]
+scale = Vector2(2, 2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2110870155]
 position = Vector2(0, -15)

@@ -8,17 +8,18 @@
 radius = 8.0
 
 [node name="slop generator" type="StaticBody2D" unique_id=1834857572]
+scale = Vector2(2, 2)
 script = ExtResource("1_skujd")
 
 [node name="slop canon" type="Sprite2D" parent="." unique_id=222321841]
 texture = ExtResource("2_7cp7r")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=26944014]
+[node name="slopcanon collision" type="CollisionShape2D" parent="." unique_id=26944014]
 shape = SubResource("CircleShape2D_dlkee")
 
 [node name="slop generator" type="Sprite2D" parent="." unique_id=918069970]
 position = Vector2(0, 8)
 texture = ExtResource("3_njm13")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=546659351]
+[node name="slop_generator_collision" type="CollisionPolygon2D" parent="." unique_id=546659351]
 polygon = PackedVector2Array(-15, 24, 15, 24, 15, 22, 14, 22, 14, 20, 13, 20, 13, 18, 12, 18, 12, 16, 11, 16, 11, 14, 10, 14, 10, 12, 9, 12, 9, 9, 8, 9, 8, 7, -8, 7, -8, 9, -9, 9, -9, 12, -10, 12, -10, 14, -11, 14, -11, 16, -12, 16, -12, 18, -13, 18, -13, 21, -14, 21, -14, 22, -15, 22)
